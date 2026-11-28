@@ -1,0 +1,3123 @@
+{
+  "week_start": "2026-11-30",
+  "season": {
+    "name": "Christmas",
+    "date": "2026-12-25",
+    "products": [
+      "gift tags",
+      "chocolate tub toppers",
+      "baubles",
+      "prints",
+      "place mats"
+    ],
+    "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+  },
+  "posts": [
+    {
+      "id": "reel-Mon",
+      "format": "reel",
+      "day": "2026-11-30",
+      "time": "18:30",
+      "video": "1ApvAubfF17iuIqbVMosnr7Fn2B13tWj0",
+      "finished_photo": "1D_mX5Q0S5CD31LS8iWghadgsS7WUpOQo",
+      "finished_video": null,
+      "item": {
+        "name": "Planner - Christmas - Budget Tracker - Making.mp4",
+        "title": "Planner - Christmas - Budget Tracker",
+        "product": "Christmas present planner",
+        "kind": "video",
+        "mime": "video/mp4",
+        "size": 13855134,
+        "md5": "b42a5d7c80f386c5da6e0233fb6b98e2",
+        "added": "2026-11-28",
+        "excluded": false,
+        "ai_made": true
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "tiktok"
+      ],
+      "text": {
+        "hook": "Nobody tells you about tracking 47 parcels",
+        "hook_score": 91,
+        "hook_options": [
+          {
+            "hook": "Stop keeping 47 Christmas lists in your head",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you about tracking 47 parcels",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to remember everyone except yourself",
+            "score": 83,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stop losing where you hid the presents",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you where you hid the presents in October",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "The Christmas Budget Tracker planner is a 20-page printed and bound planner for mums keeping Christmas organised: wishlists, budgets, gift and delivery trackers, and where you hid the presents. Dispatched within 24 hours, UK only.",
+        "ig_caption": "Nobody tells you about tracking 47 parcels\n\nThe Christmas Budget Tracker planner is a 20-page printed and bound planner for mums keeping Christmas organised: wishlists, budgets, gift and delivery trackers, and where you hid the presents. Dispatched within 24 hours, UK only.\n\nSend this to someone who always leaves wrapping to the last minute.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "template",
+        "pin_title": "Christmas present planner for busy mums to organise budgets and lists",
+        "pin_description": "A Christmas present planner designed for busy mums to keep track of budgets, lists, and hidden gifts. This 20-page printed planner helps you organise the festive chaos easily. thepolarbearsgrotto.co.uk",
+        "story_line": "Organise your Christmas chaos with this planner.",
+        "tip": "Write down where you hide every present as soon as you buy it.",
+        "tiktok_caption": "Nobody tells you about tracking 47 parcels. The Christmas Budget Tracker planner is a 20-page printed and bound planner for mums keeping Christmas organised: wishlists, budgets, gift and delivery trackers, and where you hid the presents. thepolarbearsgrotto.co.uk #personalisedgifts #christmaspresentplanner #giftideas #ukcraft",
+        "ask_line": "Send this to someone who always leaves wrapping to the last minute",
+        "search_words": [
+          "planner",
+          "Christmas",
+          "budget"
+        ],
+        "qc_score": 87,
+        "qc_parts": {
+          "hook": 27,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 5,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'planner', repeats 'planner'"
+        ]
+      },
+      "files": {
+        "video": "reel-Mon.mp4",
+        "cover": "reel-Mon-cover.jpg",
+        "cover_offset_ms": 16600,
+        "seconds": 20.4
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/chaotic-mum-christmas-present-planner"
+    },
+    {
+      "id": "reel-Tue",
+      "format": "reel",
+      "day": "2026-12-01",
+      "time": "18:30",
+      "video": "1TkaX0ZISX6Y2mzxGQp_6qJyDk1h1Pe2X",
+      "finished_photo": null,
+      "finished_video": null,
+      "item": {
+        "name": "Activity Book - My Calm Christmas - Making.mp4",
+        "title": "Activity Book - My Calm Christmas",
+        "product": "Activity books",
+        "kind": "video",
+        "mime": "video/mp4",
+        "size": 16551406,
+        "md5": "7176c55c4610c981c84c695dc3f77fc3",
+        "added": "2026-11-28",
+        "excluded": false,
+        "ai_made": true
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook",
+        "pinterest_video",
+        "tiktok"
+      ],
+      "text": {
+        "hook": "Stop letting bored little ones stare at screens",
+        "hook_score": 80,
+        "hook_options": [
+          {
+            "hook": "Stop letting bored little ones stare at screens",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "1. Too much screen time on long journeys",
+            "score": 79,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how hard long journeys are",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to face rainy days unprepared",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop the battle against too much screen time",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "An activity book packed with drawing, colouring and puzzles. Great for anyone who loves the book theme.",
+        "ig_caption": "Stop letting bored little ones stare at screens\n\nAn activity book packed with drawing, colouring and puzzles. Great for anyone who loves the book theme.\n\nWhich design would you pick? Tell me below.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "comment",
+        "caption_source": "gemini",
+        "pin_title": "Activity book for rainy days and long journeys",
+        "pin_description": "Activity book for rainy days and long journeys. Perfect stocking filler for Christmas gifts. Keep busy minds entertained without screens. thepolarbearsgrotto.co.uk",
+        "story_line": "Fun activity book for rainy days",
+        "tip": "Keep a spare activity book in the bag for unexpected delays.",
+        "tiktok_caption": "Stop letting bored little ones stare at screens. An activity book full of drawing, colouring and puzzles for anyone who loves the book theme. thepolarbearsgrotto.co.uk #activitybook #stockingfiller #kidsactivities #christmasgifts",
+        "ask_line": "Which design would you pick? Tell me below",
+        "search_words": [
+          "activity book",
+          "colouring",
+          "puzzles"
+        ],
+        "qc_score": 94,
+        "qc_parts": {
+          "hook": 24,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "video": "reel-Tue.mp4",
+        "cover": "reel-Tue-cover.jpg",
+        "cover_offset_ms": 16600,
+        "seconds": 20.4
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/activity-book-my-calm-christmas"
+    },
+    {
+      "id": "reel-Wed",
+      "format": "reel",
+      "day": "2026-12-02",
+      "time": "18:30",
+      "video": "1W8QDloWTMh9nczdXt9t4peyQ5HYZkVRe",
+      "finished_photo": null,
+      "finished_video": null,
+      "item": {
+        "name": "Planner - Christmas - Making 2.mp4",
+        "title": "Planner - Christmas",
+        "product": "Christmas present planner",
+        "kind": "video",
+        "mime": "video/mp4",
+        "size": 15849115,
+        "md5": "69aee4e979db8612b0f133bb75d7eee4",
+        "added": "2026-11-28",
+        "excluded": false,
+        "ai_made": true
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "tiktok"
+      ],
+      "text": {
+        "hook": "Nobody tells you hiding 5 presents means losing 5",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you hiding 5 presents means losing 5",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop keeping 47 Christmas lists in your head",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stop tracking parcels on 4 scraps of paper",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to build a 10-page spreadsheet",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You have 47 lists and zero idea where gifts are",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "The Christmas planner is a 20-page printed and bound planner for mums keeping Christmas organised: wishlists, budgets, gift and delivery trackers, and where you hid the presents. Dispatched within 24 hours, UK only.",
+        "ig_caption": "Nobody tells you hiding 5 presents means losing 5\n\nThe Christmas planner is a 20-page printed and bound planner for mums keeping Christmas organised: wishlists, budgets, gift and delivery trackers, and where you hid the presents. Dispatched within 24 hours, UK only.\n\nSave this for when the wrapping starts.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "template",
+        "pin_title": "Christmas Present Planner for Busy Mums Organising Gifts",
+        "pin_description": "This Christmas present planner helps you track gifts and budgets without the panic. Our printed Christmas planner is a handy gift organiser for busy mums tackling the festive chaos. Dispatched within 24 hours in the UK from thepolarbearsgrotto.co.uk.",
+        "story_line": "A printed planner for festive chaos",
+        "tip": "Write down your present hiding spots as soon as you stash them away.",
+        "tiktok_caption": "Nobody tells you hiding 5 presents means losing 5. This 20-page printed Christmas planner is made for busy mums organising family presents without the festive chaos. thepolarbearsgrotto.co.uk #ChristmasPlanner #PresentPlanner #ChristmasOrganisation #MumPlanner",
+        "ask_line": "Save this for when the wrapping starts",
+        "search_words": [
+          "Christmas planner",
+          "Christmas Present Panic Planner",
+          "A4 Christmas planner"
+        ],
+        "qc_score": 85,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 10,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "few plain search words in caption",
+          "wording: repeats 'planner'"
+        ]
+      },
+      "files": {
+        "video": "reel-Wed.mp4",
+        "cover": "reel-Wed-cover.jpg",
+        "cover_offset_ms": 16600,
+        "seconds": 20.4
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/chaotic-mum-christmas-present-planner"
+    },
+    {
+      "id": "reel-Fri",
+      "format": "reel",
+      "day": "2026-12-04",
+      "time": "18:30",
+      "video": "1wOEnj39yKyTmM7RKZQFNPO8EM8lcyZD0",
+      "finished_photo": "1_6nwYMpG-RMEowKnbqbh57wSmrU4ryY1",
+      "finished_video": null,
+      "item": {
+        "name": "Postage Style Labels - Christmas - Dinosaur - Making 2.mp4",
+        "title": "Postage Style Labels - Christmas - Dinosaur",
+        "product": "Personalised gift tags",
+        "kind": "video",
+        "mime": "video/mp4",
+        "size": 30199377,
+        "md5": "d3ded2d19e0aee204a052f9cb1fde887",
+        "added": "2026-11-28",
+        "excluded": false,
+        "ai_made": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook",
+        "pinterest_video",
+        "tiktok"
+      ],
+      "text": {
+        "hook": "You don't have to hand-write every label this Christmas",
+        "hook_score": 92,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you how long 20 gift tags take to write",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "30 presents, zero hand-written tags, one happy mum",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 ways stick-on gift tags save you time when wrapping",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "You don't have to hand-write every label this Christmas",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stop writing dinosaur labels by hand",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "These personalised dinosaur Christmas gift tags are made for busy mums wrapping lots of presents. Each printed postage label features a favourite dinosaur so presents never look generic. Just peel and stick each gift tag sticker without any hand-writing.",
+        "ig_caption": "You don't have to hand-write every label this Christmas\n\nThese personalised dinosaur Christmas gift tags are made for busy mums wrapping lots of presents. Each printed postage label features a favourite dinosaur so presents never look generic. Just peel and stick each gift tag sticker without any hand-writing.\n\nSend this to the friend who still hand-writes every tag.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Dinosaur Christmas Gift Tags | Personalised Postage Labels",
+        "pin_description": "Dinosaur Christmas gift tags make wrapping easy for busy mums. These personalised postage labels and Christmas sticker tags stop presents looking generic. Just peel and stick each dinosaur present sticker. Order at thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised dinosaur gift tags for Christmas presents",
+        "tip": "Label wrapped presents immediately so you never forget what is inside each parcel.",
+        "tiktok_caption": "You don't have to hand-write every label this Christmas. These personalised dinosaur Christmas gift tags are made for busy mums wrapping lots of presents without hand-writing labels. thepolarbearsgrotto.co.uk #ChristmasGiftTags #DinosaurChristmas #PersonalisedLabels #GiftTagStickers",
+        "ask_line": "Send this to the friend who still hand-writes every tag",
+        "search_words": [
+          "gift tags",
+          "postage label",
+          "gift tag sticker"
+        ],
+        "qc_score": 98,
+        "qc_parts": {
+          "hook": 28,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "video": "reel-Fri.mp4",
+        "cover": "reel-Fri-cover.jpg",
+        "cover_offset_ms": 16600,
+        "seconds": 20.4
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/dinosaur-personalised-christmas-postage-labels"
+    },
+    {
+      "id": "reel-Sun",
+      "format": "reel",
+      "day": "2026-12-06",
+      "time": "18:30",
+      "video": "1Va30O9LXzYgGBrVNtJASAItmL-Zq4pHX",
+      "finished_photo": "1vmw6_PzdTUHsTENdovyRt5-uAJT7MuZ6",
+      "finished_video": null,
+      "item": {
+        "name": "Planner - Christmas - Where Did I Hide It - Making.mp4",
+        "title": "Planner - Christmas - Where Did I Hide It",
+        "product": "Christmas present planner",
+        "kind": "video",
+        "mime": "video/mp4",
+        "size": 13825733,
+        "md5": "9bc9d5fda5c86e6775a9128feba01024",
+        "added": "2026-11-28",
+        "excluded": false,
+        "ai_made": true
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook",
+        "pinterest_video",
+        "tiktok"
+      ],
+      "text": {
+        "hook": "Nobody tells you where you hid the presents in October",
+        "hook_score": 80,
+        "hook_options": [
+          {
+            "hook": "Stop keeping 47 Christmas lists in your head",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "You don't have to remember everyone except yourself",
+            "score": 83,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you where you hid the presents in October",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you about tracking parcels",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop letting the budget creep up",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "The Christmas Where Did I Hide It planner is a 20-page printed and bound planner for mums keeping Christmas organised: wishlists, budgets, gift and delivery trackers, and where you hid the presents. Dispatched within 24 hours, UK only.",
+        "ig_caption": "Nobody tells you where you hid the presents in October\n\nThe Christmas Where Did I Hide It planner is a 20-page printed and bound planner for mums keeping Christmas organised: wishlists, budgets, gift and delivery trackers, and where you hid the presents. Dispatched within 24 hours, UK only.\n\nTell me in the comments: who's on your list this year?\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "comment",
+        "caption_source": "template",
+        "pin_title": "Christmas present planner for mums",
+        "pin_description": "Christmas present planner to keep festive chaos organised. A 20-page printed and bound A4 planner with wishlists, budgets, gift tracking, and hidden present reminders. Perfect for mums managing the festive season. thepolarbearsgrotto.co.uk",
+        "story_line": "Organise your Christmas present panic",
+        "tip": "Write down where you hide gifts right away so you do not forget them.",
+        "tiktok_caption": "Nobody tells you where you hid the presents in October. The Christmas Where Did I Hide It planner is a 20-page printed and bound planner for mums keeping Christmas organised: wishlists, budgets, gift and delivery trackers, and where you hid the presents. thepolarbearsgrotto.co.uk #personalisedgifts #christmaspresentplanner #giftideas #ukcraft",
+        "ask_line": "Tell me in the comments: who's on your list this year?",
+        "search_words": [
+          "Christmas present planner",
+          "planner",
+          "A4 planner"
+        ],
+        "qc_score": 74,
+        "qc_parts": {
+          "hook": 24,
+          "search_words": 10,
+          "one_ask": 15,
+          "sounds_human": 5,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "few plain search words in caption",
+          "wording: repeats 'planner', repeats 'planner'"
+        ]
+      },
+      "files": {
+        "video": "reel-Sun.mp4",
+        "cover": "reel-Sun-cover.jpg",
+        "cover_offset_ms": 16600,
+        "seconds": 20.4
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/chaotic-mum-christmas-present-planner"
+    },
+    {
+      "id": "carousel-Wed",
+      "format": "carousel",
+      "day": "2026-12-02",
+      "time": "18:30",
+      "photos": [
+        "1p_WindkYQTDrjzvV8bt7GL54Q6KYuPS-",
+        "1RFRR-FqdXbp_5MqCNdynsXCPJSgrPRUk"
+      ],
+      "item": {
+        "name": "Postage style label - Christmas - Dinosaur - Mockup - Finished.jpg",
+        "title": "Postage style label - Christmas - Dinosaur",
+        "product": "Personalised gift tags",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 1182060,
+        "md5": "fe9182a395dda339cf3abe5571de0c7d",
+        "added": "2026-11-28",
+        "excluded": false,
+        "ai_made": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "One tip to stop your presents looking generic",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "One tip to stop your presents looking generic",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how long 20 gift tags take to write",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "30 presents, zero hand-written tags, one happy mum",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 ways stick-on gift tags save you time when wrapping",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how hard wrapping dinosaur gifts is",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "These printed gift tags feature a picture of a dinosaur. They are just peel and stick with no hand-writing, made for busy mums wrapping lots of presents.",
+        "ig_caption": "One tip to stop your presents looking generic\n\nThese printed gift tags feature a picture of a dinosaur. They are just peel and stick with no hand-writing, made for busy mums wrapping lots of presents.\n\nSave this so you have it in December.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Christmas dinosaur gift tag stickers",
+        "pin_description": "Personalised Christmas dinosaur gift tag stickers for busy mums wrapping lots of presents. Avoid generic gifts and hand-writing. Printed labels with your favourite hobby or picture. thepolarbearsgrotto.co.uk",
+        "story_line": "No hand-writing gift tags",
+        "tip": "Keep your scissors and tape in a basket so you can wrap gifts quickly.",
+        "tiktok_caption": "One tip to stop your presents looking generic. These printed dinosaur gift tags are just peel and stick for busy mums wrapping lots of presents. thepolarbearsgrotto.co.uk #ChristmasGiftTags #DinosaurStickers #BusyMums #ChristmasWrapping",
+        "ask_line": "Save this so you have it in December",
+        "search_words": [
+          "gift tags",
+          "label",
+          "sticker"
+        ],
+        "qc_score": 90,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 10,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "few plain search words in caption"
+        ]
+      },
+      "files": {
+        "slides": [
+          "carousel-Wed-1.png",
+          "carousel-Wed-2.png",
+          "carousel-Wed-3.png",
+          "carousel-Wed-4.png",
+          "carousel-Wed-5.png"
+        ]
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/dinosaur-personalised-christmas-postage-labels"
+    },
+    {
+      "id": "photo-Mon",
+      "format": "photo",
+      "day": "2026-11-30",
+      "time": "18:30",
+      "photo": "1hrjQWwnC_VI1lybk-72nupysuMPkXlt8",
+      "item": {
+        "name": "Personalised Snowman Family Print - Christmas - The Baker Family - Framed - Finished.png",
+        "title": "Personalised Snowman Family Print - Christmas - The Baker Family - Framed",
+        "product": "Personalised prints",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 980625,
+        "md5": "e7cfe6c5ca2d101ffc0b7d66241751a9",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "Nobody tells you how hard it is to find a personal print",
+        "hook_score": 92,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you how hard it is to find a personal print",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you the most personal gift can be a print",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stop buying generic gifts for Christmas",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to settle for boring Christmas gifts",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you that most Christmas gifts could be for anyone",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "Christmas The Baker Family Framed snowman family print, a personalised print made for the person you're giving it to. Dispatched within 24 hours, UK only.",
+        "ig_caption": "Nobody tells you how hard it is to find a personal print\n\nChristmas The Baker Family Framed snowman family print, a personalised print made for the person you're giving it to. Dispatched within 24 hours, UK only.\n\nSend this to the friend who's impossible to buy for.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "template",
+        "pin_title": "Personalised Christmas print for family gifts",
+        "pin_description": "Personalised print: Christmas The Baker Family Framed snowman family print. Prints personalised for the person you're giving them to. Dispatched within 24 hours, UK only. thepolarbearsgrotto.co.uk",
+        "story_line": "A special Christmas print for the family",
+        "tip": "Write down a list of family names before you order to make sure everyone is included.",
+        "tiktok_caption": "Nobody tells you how hard it is to find a personal print. This printed keepsake is a wonderful choice for people looking for a personal gift. thepolarbearsgrotto.co.uk #ChristmasPrint #PersonalisedGift #FamilyPrint #ChristmasDecor",
+        "ask_line": "Send this to the friend who's impossible to buy for",
+        "search_words": [
+          "printed",
+          "print",
+          "gift"
+        ],
+        "qc_score": 78,
+        "qc_parts": {
+          "hook": 28,
+          "search_words": 10,
+          "one_ask": 15,
+          "sounds_human": 5,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "few plain search words in caption",
+          "wording: repeats 'family', repeats 'family'"
+        ]
+      },
+      "files": {
+        "image": "photo-Mon.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/family-christmas-portrait-snowmen"
+    },
+    {
+      "id": "photo-Thu",
+      "format": "photo",
+      "day": "2026-12-03",
+      "time": "18:30",
+      "photo": "18YfIbKonm7SOpY3bE3rVk3TZ7UkVqxqH",
+      "item": {
+        "name": "Personalised Snowman Family Print - Christmas - The Potter Family - Framed - Finished.png",
+        "title": "Personalised Snowman Family Print - Christmas - The Potter Family - Framed",
+        "product": "Personalised prints",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 991335,
+        "md5": "bf5f2accb5155ae6165ec5dad626ab4f",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "Giving one generic present feels like you did not even think",
+        "hook_score": 88,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you the most personal gift can be a print",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Giving one generic present feels like you did not even think",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You do not have to settle for one more generic family present",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how sad generic snowman presents look under the tree",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop buying gifts that could be for anyone instead of the Potters",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This snowman family print is framed and personalised for the household. It is made for people looking for a personal gift this Christmas. Each family print brings joy to the home.",
+        "ig_caption": "Giving one generic present feels like you did not even think\n\nThis snowman family print is framed and personalised for the household. It is made for people looking for a personal gift this Christmas. Each family print brings joy to the home.\n\nTell me in the comments: who's on your list this year?\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "comment",
+        "caption_source": "gemini",
+        "pin_title": "Personalised snowman family print for Christmas gifts",
+        "pin_description": "Personalised snowman family print for Christmas. This framed print is ideal for people looking for a personal gift for the home. A lovely Christmas print for the whole family, dispatched within 24 hours in the UK. Find yours at thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised snowman family print for Christmas",
+        "tip": "Choose presents with family names included so the gift feels truly personal in any home.",
+        "tiktok_caption": "Giving one generic present feels like you did not even think. This framed snowman family print is a personalised Christmas keepsake for people looking for a personal gift. thepolarbearsgrotto.co.uk #PersonalisedPrint #SnowmanPrint #FamilyChristmasGift #ChristmasPrint",
+        "ask_line": "Tell me in the comments: who's on your list this year?",
+        "search_words": [
+          "snowman family print",
+          "personal gift",
+          "family print"
+        ],
+        "qc_score": 96,
+        "qc_parts": {
+          "hook": 26,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "photo-Thu.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/family-christmas-portrait-snowmen"
+    },
+    {
+      "id": "photo-Sat",
+      "format": "photo",
+      "day": "2026-12-05",
+      "time": "18:30",
+      "photo": "1M2vdvnHEAc6uSZnFIgBjzvAAjZRezATI",
+      "item": {
+        "name": "Personalised Snowman Family Print - Christmas - The Potter Family - Finished.png",
+        "title": "Personalised Snowman Family Print - Christmas - The Potter Family",
+        "product": "Personalised prints",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 474828,
+        "md5": "7905f61a52253a67d89c2c6f5d10816e",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "Nobody tells you how hard it is to find a truly personal print",
+        "hook_score": 84,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you the most personal gift can be a print",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how hard it is to find a truly personal print",
+            "score": 84,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 7,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop giving gifts that could be for anyone on your list",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to settle for a generic gift this Christmas",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you that most gifts could be for absolutely anyone",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "Christmas The Potter Family snowman family print, a personalised print made for the person you're giving it to. Dispatched within 24 hours, UK only.",
+        "ig_caption": "Nobody tells you how hard it is to find a truly personal print\n\nChristmas The Potter Family snowman family print, a personalised print made for the person you're giving it to. Dispatched within 24 hours, UK only.\n\nSave this so you have it in December.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "template",
+        "pin_title": "Personalised Snowman Family Print",
+        "pin_description": "Personalised print: Christmas The Potter Family snowman family print. Prints personalised for the person you're giving them to. Dispatched within 24 hours, UK only. thepolarbearsgrotto.co.uk",
+        "story_line": "A personal print for the Potter family",
+        "tip": "Write down what they love most before you start looking for a gift.",
+        "tiktok_caption": "Nobody tells you how hard it is to find a truly personal print. Christmas The Potter Family snowman family print, a personalised print made for the person you're giving it to. thepolarbearsgrotto.co.uk #personalisedgifts #personalisedprint #giftideas #ukcraft",
+        "ask_line": "Save this so you have it in December",
+        "search_words": [
+          "printed item",
+          "personal gift",
+          "print"
+        ],
+        "qc_score": 70,
+        "qc_parts": {
+          "hook": 25,
+          "search_words": 10,
+          "one_ask": 15,
+          "sounds_human": 0,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "few plain search words in caption",
+          "wording: repeats 'family', repeats 'family', repeats 'family'"
+        ]
+      },
+      "files": {
+        "image": "photo-Sat.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/family-christmas-portrait-snowmen"
+    },
+    {
+      "id": "pin-Mon",
+      "format": "pin",
+      "day": "2026-11-30",
+      "time": "20:00",
+      "photo": "1RhzAYx0tS-JTfnu69Px3iZs_51b7Dkh5",
+      "item": {
+        "name": "Personalised Snowman Family Print - Christmas - The Baker Family - Finished.png",
+        "title": "Personalised Snowman Family Print - Christmas - The Baker Family",
+        "product": "Personalised prints",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 368567,
+        "md5": "8a2a974282ba038d55bfdedc3c1bf3fd",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "Stop giving gifts that could be for anyone",
+        "hook_score": 80,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you the most personal gift can be a print",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stop giving gifts that could be for anyone",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to give the Baker family a generic present",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop giving gifts that look the same as everyone else's",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "You don't have to guess. Put their favourite thing on it",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          }
+        ],
+        "body": "Christmas The Baker Family snowman family print, a personalised print made for the person you're giving it to. Dispatched within 24 hours, UK only.",
+        "ig_caption": "Stop giving gifts that could be for anyone\n\nChristmas The Baker Family snowman family print, a personalised print made for the person you're giving it to. Dispatched within 24 hours, UK only.\n\nSend this to the friend who's impossible to buy for.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "template",
+        "pin_title": "Personalised print: Christmas The Baker Family snowman family print",
+        "pin_description": "Personalised print: Christmas The Baker Family snowman family print. Prints personalised for the person you're giving them to. Dispatched within 24 hours, UK only. thepolarbearsgrotto.co.uk",
+        "story_line": "A personal print for the Baker family.",
+        "tip": "Write down names early so you do not forget anyone.",
+        "tiktok_caption": "Stop giving gifts that could be for anyone. Christmas The Baker Family snowman family print, a personalised print made for the person you're giving it to. thepolarbearsgrotto.co.uk #personalisedgifts #personalisedprint #giftideas #ukcraft",
+        "ask_line": "Send this to the friend who's impossible to buy for",
+        "search_words": [
+          "personal print",
+          "Snowman Family",
+          "Baker family"
+        ],
+        "qc_score": 79,
+        "qc_parts": {
+          "hook": 24,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 0,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'family', repeats 'family', repeats 'family', repeats 'family'"
+        ]
+      },
+      "files": {
+        "image": "pin-Mon.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/family-christmas-portrait-snowmen"
+    },
+    {
+      "id": "story-Mon",
+      "format": "story",
+      "day": "2026-11-30",
+      "time": "09:00",
+      "photo": "1RhzAYx0tS-JTfnu69Px3iZs_51b7Dkh5",
+      "item": {
+        "name": "Personalised Snowman Family Print - Christmas - The Baker Family - Finished.png",
+        "title": "Personalised Snowman Family Print - Christmas - The Baker Family",
+        "product": "Personalised prints",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 368567,
+        "md5": "8a2a974282ba038d55bfdedc3c1bf3fd",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "Stop giving gifts that could be for anyone",
+        "hook_score": 80,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you the most personal gift can be a print",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stop giving gifts that could be for anyone",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to give the Baker family a generic present",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop giving gifts that look the same as everyone else's",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "You don't have to guess. Put their favourite thing on it",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          }
+        ],
+        "body": "Christmas The Baker Family snowman family print, a personalised print made for the person you're giving it to. Dispatched within 24 hours, UK only.",
+        "ig_caption": "Stop giving gifts that could be for anyone\n\nChristmas The Baker Family snowman family print, a personalised print made for the person you're giving it to. Dispatched within 24 hours, UK only.\n\nSend this to the friend who's impossible to buy for.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "template",
+        "pin_title": "Personalised print: Christmas The Baker Family snowman family print",
+        "pin_description": "Personalised print: Christmas The Baker Family snowman family print. Prints personalised for the person you're giving them to. Dispatched within 24 hours, UK only. thepolarbearsgrotto.co.uk",
+        "story_line": "A personal print for the Baker family.",
+        "tip": "Write down names early so you do not forget anyone.",
+        "tiktok_caption": "Stop giving gifts that could be for anyone. Christmas The Baker Family snowman family print, a personalised print made for the person you're giving it to. thepolarbearsgrotto.co.uk #personalisedgifts #personalisedprint #giftideas #ukcraft",
+        "ask_line": "Send this to the friend who's impossible to buy for",
+        "search_words": [
+          "personal print",
+          "Snowman Family",
+          "Baker family"
+        ],
+        "qc_score": 79,
+        "qc_parts": {
+          "hook": 24,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 0,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'family', repeats 'family', repeats 'family', repeats 'family'"
+        ]
+      },
+      "files": {
+        "image": "story-Mon.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/family-christmas-portrait-snowmen"
+    },
+    {
+      "id": "pin-Tue",
+      "format": "pin",
+      "day": "2026-12-01",
+      "time": "20:00",
+      "photo": "1ykV6jVrtBd9QUFsP8fB0DIYvqa5UCRMY",
+      "item": {
+        "name": "Tub Topper - Christmas - White Bear in Stocking - Finished.png",
+        "title": "Tub Topper - Christmas - White Bear in Stocking",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 4021652,
+        "md5": "f368beaac84cd5f51a67d42a0a2875cb",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "Three chocolate tub stickers sorted out family gifts in one go",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Stop giving plain chocolate tubs that look like every other gift",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Three chocolate tub stickers sorted out family gifts in one go",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "A tub sticker for the top of a chocolate tub with their name and favourite thing on. It is made for mums and families giving chocolate tubs as gifts.",
+        "ig_caption": "Three chocolate tub stickers sorted out family gifts in one go\n\nA tub sticker for the top of a chocolate tub with their name and favourite thing on. It is made for mums and families giving chocolate tubs as gifts.\n\nSend this to the mum who does it all.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Chocolate tub sticker for Christmas gifts",
+        "pin_description": "Chocolate tub sticker for Christmas gifts. Personalised chocolate topper with names. Fun chocolate tub labels for family presents. thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised chocolate tub stickers for family gifts",
+        "tip": "Wrap your chocolate tub in colourful paper before adding the personalised topper for an extra special touch.",
+        "tiktok_caption": "Three chocolate tub stickers sorted out family gifts in one go. Christmas White Bear in Stocking tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Send this to the mum who does it all",
+        "search_words": [
+          "tub",
+          "topper",
+          "chocolate"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "pin-Tue.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-baby-polar-bear"
+    },
+    {
+      "id": "story-Tue",
+      "format": "story",
+      "day": "2026-12-01",
+      "time": "09:00",
+      "photo": "1ykV6jVrtBd9QUFsP8fB0DIYvqa5UCRMY",
+      "item": {
+        "name": "Tub Topper - Christmas - White Bear in Stocking - Finished.png",
+        "title": "Tub Topper - Christmas - White Bear in Stocking",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 4021652,
+        "md5": "f368beaac84cd5f51a67d42a0a2875cb",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "Three chocolate tub stickers sorted out family gifts in one go",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Stop giving plain chocolate tubs that look like every other gift",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Three chocolate tub stickers sorted out family gifts in one go",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "A tub sticker for the top of a chocolate tub with their name and favourite thing on. It is made for mums and families giving chocolate tubs as gifts.",
+        "ig_caption": "Three chocolate tub stickers sorted out family gifts in one go\n\nA tub sticker for the top of a chocolate tub with their name and favourite thing on. It is made for mums and families giving chocolate tubs as gifts.\n\nSend this to the mum who does it all.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Chocolate tub sticker for Christmas gifts",
+        "pin_description": "Chocolate tub sticker for Christmas gifts. Personalised chocolate topper with names. Fun chocolate tub labels for family presents. thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised chocolate tub stickers for family gifts",
+        "tip": "Wrap your chocolate tub in colourful paper before adding the personalised topper for an extra special touch.",
+        "tiktok_caption": "Three chocolate tub stickers sorted out family gifts in one go. Christmas White Bear in Stocking tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Send this to the mum who does it all",
+        "search_words": [
+          "tub",
+          "topper",
+          "chocolate"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "story-Tue.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-baby-polar-bear"
+    },
+    {
+      "id": "pin-Wed",
+      "format": "pin",
+      "day": "2026-12-02",
+      "time": "20:00",
+      "photo": "1XB7fmBi3b8WZO_QcCWGhbv13T99ZGBYS",
+      "item": {
+        "name": "Tub Topper - Christmas - Kitten in Stocking - Finished.jpg",
+        "title": "Tub Topper - Christmas - Kitten in Stocking",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 546739,
+        "md5": "6ef3f24831e83967e128c2fdb591c8ad",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "One mum ordered three chocolate tub stickers for her family",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Stop giving a plain tub of chocolates this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "One mum ordered three chocolate tub stickers for her family",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Three chocolate tub stickers ordered to give to family",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "Turn a plain tub of chocolates into a personal gift with a printed topper. It is made for mums and families giving chocolate tubs as gifts.",
+        "ig_caption": "One mum ordered three chocolate tub stickers for her family\n\nTurn a plain tub of chocolates into a personal gift with a printed topper. It is made for mums and families giving chocolate tubs as gifts.\n\nSend this to someone who always leaves wrapping to the last minute.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Chocolate tub sticker for Christmas",
+        "pin_description": "Chocolate tub sticker for Christmas. Turn a plain tub of chocolates into a personal gift with a printed topper for mums and families giving chocolate tubs as gifts. Order from thepolarbearsgrotto.co.uk",
+        "story_line": "Turn your chocolate tub into a personal gift",
+        "tip": "Keep a spare chocolate tub sticker ready in your drawer for unexpected visitors.",
+        "tiktok_caption": "One mum ordered three chocolate tub stickers for her family. This printed chocolate tub topper turns a plain tub into a personal gift for families. thepolarbearsgrotto.co.uk #chocolatetub #tubtopper #christmasgift #personalisation",
+        "ask_line": "Send this to someone who always leaves wrapping to the last minute",
+        "search_words": [
+          "tub",
+          "topper",
+          "chocolate"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "pin-Wed.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-kitten-in-stocking"
+    },
+    {
+      "id": "story-Wed",
+      "format": "story",
+      "day": "2026-12-02",
+      "time": "09:00",
+      "photo": "1XB7fmBi3b8WZO_QcCWGhbv13T99ZGBYS",
+      "item": {
+        "name": "Tub Topper - Christmas - Kitten in Stocking - Finished.jpg",
+        "title": "Tub Topper - Christmas - Kitten in Stocking",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 546739,
+        "md5": "6ef3f24831e83967e128c2fdb591c8ad",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "One mum ordered three chocolate tub stickers for her family",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Stop giving a plain tub of chocolates this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "One mum ordered three chocolate tub stickers for her family",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Three chocolate tub stickers ordered to give to family",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "Turn a plain tub of chocolates into a personal gift with a printed topper. It is made for mums and families giving chocolate tubs as gifts.",
+        "ig_caption": "One mum ordered three chocolate tub stickers for her family\n\nTurn a plain tub of chocolates into a personal gift with a printed topper. It is made for mums and families giving chocolate tubs as gifts.\n\nSend this to someone who always leaves wrapping to the last minute.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Chocolate tub sticker for Christmas",
+        "pin_description": "Chocolate tub sticker for Christmas. Turn a plain tub of chocolates into a personal gift with a printed topper for mums and families giving chocolate tubs as gifts. Order from thepolarbearsgrotto.co.uk",
+        "story_line": "Turn your chocolate tub into a personal gift",
+        "tip": "Keep a spare chocolate tub sticker ready in your drawer for unexpected visitors.",
+        "tiktok_caption": "One mum ordered three chocolate tub stickers for her family. This printed chocolate tub topper turns a plain tub into a personal gift for families. thepolarbearsgrotto.co.uk #chocolatetub #tubtopper #christmasgift #personalisation",
+        "ask_line": "Send this to someone who always leaves wrapping to the last minute",
+        "search_words": [
+          "tub",
+          "topper",
+          "chocolate"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "story-Wed.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-kitten-in-stocking"
+    },
+    {
+      "id": "pin-Thu",
+      "format": "pin",
+      "day": "2026-12-03",
+      "time": "20:00",
+      "photo": "1bPzhQEoi648hbxHtPMPVW7PmyR41znsj",
+      "item": {
+        "name": "Tub Topper - Christmas - Elf - Finished.png",
+        "title": "Tub Topper - Christmas - Elf",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3661719,
+        "md5": "c30885f75ef7e56692140696197ce752",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "Three chocolate tub stickers sorted my whole family gift list",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Three chocolate tub stickers sorted my whole family gift list",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stop giving plain chocolate tubs that look like everyone else's",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "Christmas Elf tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. Dispatched within 24 hours, UK only.",
+        "ig_caption": "Three chocolate tub stickers sorted my whole family gift list\n\nChristmas Elf tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. Dispatched within 24 hours, UK only.\n\nSend this to the friend who still hand-writes every tag.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "template",
+        "pin_title": "Personalised Chocolate Tub Stickers for Christmas Gifts",
+        "pin_description": "Personalised chocolate tub stickers make great Christmas gifts for family. Turn a plain tub of chocolates into a personal gift with names and hobbies. Easy to apply for mums and families. thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised chocolate tub stickers for Christmas",
+        "tip": "Keep a spare chocolate tub sticker in your drawer for unexpected visitors.",
+        "tiktok_caption": "Three chocolate tub stickers sorted my whole family gift list. These personalised chocolate tub stickers turn a plain tub of chocolates into a personal gift for mums and families. thepolarbearsgrotto.co.uk #ChocolateTubStickers #PersonalisedGifts #ChristmasGifts #StockingFillers",
+        "ask_line": "Send this to the friend who still hand-writes every tag",
+        "search_words": [
+          "tub",
+          "topper",
+          "chocolate"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "pin-Thu.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-santas-little-helper-elf"
+    },
+    {
+      "id": "story-Thu",
+      "format": "story",
+      "day": "2026-12-03",
+      "time": "09:00",
+      "photo": "1bPzhQEoi648hbxHtPMPVW7PmyR41znsj",
+      "item": {
+        "name": "Tub Topper - Christmas - Elf - Finished.png",
+        "title": "Tub Topper - Christmas - Elf",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3661719,
+        "md5": "c30885f75ef7e56692140696197ce752",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "Three chocolate tub stickers sorted my whole family gift list",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Three chocolate tub stickers sorted my whole family gift list",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stop giving plain chocolate tubs that look like everyone else's",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "Christmas Elf tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. Dispatched within 24 hours, UK only.",
+        "ig_caption": "Three chocolate tub stickers sorted my whole family gift list\n\nChristmas Elf tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. Dispatched within 24 hours, UK only.\n\nSend this to the friend who still hand-writes every tag.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "template",
+        "pin_title": "Personalised Chocolate Tub Stickers for Christmas Gifts",
+        "pin_description": "Personalised chocolate tub stickers make great Christmas gifts for family. Turn a plain tub of chocolates into a personal gift with names and hobbies. Easy to apply for mums and families. thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised chocolate tub stickers for Christmas",
+        "tip": "Keep a spare chocolate tub sticker in your drawer for unexpected visitors.",
+        "tiktok_caption": "Three chocolate tub stickers sorted my whole family gift list. These personalised chocolate tub stickers turn a plain tub of chocolates into a personal gift for mums and families. thepolarbearsgrotto.co.uk #ChocolateTubStickers #PersonalisedGifts #ChristmasGifts #StockingFillers",
+        "ask_line": "Send this to the friend who still hand-writes every tag",
+        "search_words": [
+          "tub",
+          "topper",
+          "chocolate"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "story-Thu.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-santas-little-helper-elf"
+    },
+    {
+      "id": "pin-Fri",
+      "format": "pin",
+      "day": "2026-12-04",
+      "time": "20:00",
+      "photo": "1BzP0bd8eduOSxPwp_B5PEeI_lG0iXkIz",
+      "item": {
+        "name": "Tub Topper - Christmas - Teddy - Finished.png",
+        "title": "Tub Topper - Christmas - Teddy",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3692488,
+        "md5": "fced7e5bf5157efabe853250725c3bf1",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "Three chocolate tub stickers sorted gifts for parents and siblings",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Three chocolate tub stickers sorted gifts for parents and siblings",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how fast chocolate tub labels take to write",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "Christmas Teddy tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. Dispatched within 24 hours, UK only.",
+        "ig_caption": "Three chocolate tub stickers sorted gifts for parents and siblings\n\nChristmas Teddy tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. Dispatched within 24 hours, UK only.\n\nSend this to the mum who does it all.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "template",
+        "pin_title": "Personalised chocolate tub stickers for Christmas gifts",
+        "pin_description": "Personalised chocolate tub stickers add a name and favourite thing to the top of a tub. Perfect for mums and families giving chocolate tubs as gifts this Christmas. Turn a plain chocolate tub into a personal gift at thepolarbearsgrotto.co.uk.",
+        "story_line": "Personalised chocolate tub stickers for Christmas gifts",
+        "tip": "Wrap a ribbon around your chocolate tub to make it look extra special.",
+        "tiktok_caption": "Three chocolate tub stickers sorted gifts for parents and siblings. Personalised chocolate tub stickers turn a plain tub into a personal gift for mums and families. thepolarbearsgrotto.co.uk #chocolatetub #tubtopper #chocolateperfection #christmasgiftsuk",
+        "ask_line": "Send this to the mum who does it all",
+        "search_words": [
+          "tub",
+          "topper",
+          "chocolate"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "pin-Fri.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-teddy"
+    },
+    {
+      "id": "story-Fri",
+      "format": "story",
+      "day": "2026-12-04",
+      "time": "09:00",
+      "photo": "1BzP0bd8eduOSxPwp_B5PEeI_lG0iXkIz",
+      "item": {
+        "name": "Tub Topper - Christmas - Teddy - Finished.png",
+        "title": "Tub Topper - Christmas - Teddy",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3692488,
+        "md5": "fced7e5bf5157efabe853250725c3bf1",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "Three chocolate tub stickers sorted gifts for parents and siblings",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Three chocolate tub stickers sorted gifts for parents and siblings",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how fast chocolate tub labels take to write",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "Christmas Teddy tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. Dispatched within 24 hours, UK only.",
+        "ig_caption": "Three chocolate tub stickers sorted gifts for parents and siblings\n\nChristmas Teddy tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. Dispatched within 24 hours, UK only.\n\nSend this to the mum who does it all.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "template",
+        "pin_title": "Personalised chocolate tub stickers for Christmas gifts",
+        "pin_description": "Personalised chocolate tub stickers add a name and favourite thing to the top of a tub. Perfect for mums and families giving chocolate tubs as gifts this Christmas. Turn a plain chocolate tub into a personal gift at thepolarbearsgrotto.co.uk.",
+        "story_line": "Personalised chocolate tub stickers for Christmas gifts",
+        "tip": "Wrap a ribbon around your chocolate tub to make it look extra special.",
+        "tiktok_caption": "Three chocolate tub stickers sorted gifts for parents and siblings. Personalised chocolate tub stickers turn a plain tub into a personal gift for mums and families. thepolarbearsgrotto.co.uk #chocolatetub #tubtopper #chocolateperfection #christmasgiftsuk",
+        "ask_line": "Send this to the mum who does it all",
+        "search_words": [
+          "tub",
+          "topper",
+          "chocolate"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "story-Fri.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-teddy"
+    },
+    {
+      "id": "pin-Sat",
+      "format": "pin",
+      "day": "2026-12-05",
+      "time": "20:00",
+      "photo": "1m4xmU7V3zdVH19MpzXIJ6BdAWM2modLi",
+      "item": {
+        "name": "Tub Topper - Christmas - Reindeer - Finished.png",
+        "title": "Tub Topper - Christmas - Reindeer",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3669076,
+        "md5": "8629eb77c8e33b3d63b67a7d747de6bd",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "Nobody tells you how hard it is to make chocolate tubs feel personal",
+        "hook_score": 92,
+        "hook_options": [
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how hard it is to make chocolate tubs feel personal",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 7,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "One simple way to turn a plain tub of chocolates into a personal gift",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 7,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "These tub stickers are made for mums and families giving chocolate tubs as gifts. They add a name and favourite thing to the top of a chocolate tub.",
+        "ig_caption": "Nobody tells you how hard it is to make chocolate tubs feel personal\n\nThese tub stickers are made for mums and families giving chocolate tubs as gifts. They add a name and favourite thing to the top of a chocolate tub.\n\nSend this to someone who always leaves wrapping to the last minute.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Chocolate tub stickers for personal Christmas gifts",
+        "pin_description": "Chocolate tub stickers turn a plain tub into a personal gift for family and friends. Personalised chocolate tub toppers make Christmas gifting easy. Find them at thepolarbearsgrotto.co.uk",
+        "story_line": "Turn a plain chocolate tub into a personal gift",
+        "tip": "Keep a spare chocolate tub in the cupboard so you are always ready for unexpected visitors.",
+        "tiktok_caption": "Nobody tells you how hard it is to make chocolate tubs feel personal. Christmas Reindeer tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Send this to someone who always leaves wrapping to the last minute",
+        "search_words": [
+          "tub",
+          "topper",
+          "chocolate"
+        ],
+        "qc_score": 93,
+        "qc_parts": {
+          "hook": 28,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "pin-Sat.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-reindeer"
+    },
+    {
+      "id": "story-Sat",
+      "format": "story",
+      "day": "2026-12-05",
+      "time": "09:00",
+      "photo": "1m4xmU7V3zdVH19MpzXIJ6BdAWM2modLi",
+      "item": {
+        "name": "Tub Topper - Christmas - Reindeer - Finished.png",
+        "title": "Tub Topper - Christmas - Reindeer",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3669076,
+        "md5": "8629eb77c8e33b3d63b67a7d747de6bd",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "Nobody tells you how hard it is to make chocolate tubs feel personal",
+        "hook_score": 92,
+        "hook_options": [
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how hard it is to make chocolate tubs feel personal",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 7,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "One simple way to turn a plain tub of chocolates into a personal gift",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 7,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "These tub stickers are made for mums and families giving chocolate tubs as gifts. They add a name and favourite thing to the top of a chocolate tub.",
+        "ig_caption": "Nobody tells you how hard it is to make chocolate tubs feel personal\n\nThese tub stickers are made for mums and families giving chocolate tubs as gifts. They add a name and favourite thing to the top of a chocolate tub.\n\nSend this to someone who always leaves wrapping to the last minute.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Chocolate tub stickers for personal Christmas gifts",
+        "pin_description": "Chocolate tub stickers turn a plain tub into a personal gift for family and friends. Personalised chocolate tub toppers make Christmas gifting easy. Find them at thepolarbearsgrotto.co.uk",
+        "story_line": "Turn a plain chocolate tub into a personal gift",
+        "tip": "Keep a spare chocolate tub in the cupboard so you are always ready for unexpected visitors.",
+        "tiktok_caption": "Nobody tells you how hard it is to make chocolate tubs feel personal. Christmas Reindeer tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Send this to someone who always leaves wrapping to the last minute",
+        "search_words": [
+          "tub",
+          "topper",
+          "chocolate"
+        ],
+        "qc_score": 93,
+        "qc_parts": {
+          "hook": 28,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "story-Sat.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-reindeer"
+    },
+    {
+      "id": "pin-Sun",
+      "format": "pin",
+      "day": "2026-12-06",
+      "time": "20:00",
+      "photo": "1EfUDdtxil5XIMnTpkrCJmDPErmT0-_pD",
+      "item": {
+        "name": "Tub Topper - Christmas - Santa with Nice List - Finished.png",
+        "title": "Tub Topper - Christmas - Santa with Nice List",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3402717,
+        "md5": "a7822735e9a8215107eaa42ea093510e",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "3 chocolate tub stickers ordered by a mum for her parents and siblings",
+        "hook_score": 92,
+        "hook_options": [
+          {
+            "hook": "Stop giving plain chocolate tubs that look like every other gift",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tub stickers ordered by a mum for her parents and siblings",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 7,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "Christmas Santa with Nice List tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. Dispatched within 24 hours, UK only.",
+        "ig_caption": "3 chocolate tub stickers ordered by a mum for her parents and siblings\n\nChristmas Santa with Nice List tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. Dispatched within 24 hours, UK only.\n\nSend this to the friend who still hand-writes every tag.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "template",
+        "pin_title": "Chocolate tub sticker with name and favourite thing",
+        "pin_description": "Chocolate tub sticker to turn a plain tub into a personal gift. Perfect for mums and families giving chocolate tubs as gifts this Christmas. Add a name and favourite thing to your chocolate tub topper. thepolarbearsgrotto.co.uk",
+        "story_line": "Turn a chocolate tub into a personal gift.",
+        "tip": "Wrap a ribbon around your chocolate tub to make it look extra special.",
+        "tiktok_caption": "3 chocolate tub stickers ordered by a mum for her parents and siblings. Christmas Santa with Nice List tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Send this to the friend who still hand-writes every tag",
+        "search_words": [
+          "chocolate tub",
+          "tub topper",
+          "personal gift"
+        ],
+        "qc_score": 88,
+        "qc_parts": {
+          "hook": 28,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 5,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper', repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "pin-Sun.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-santa-with-nice-list-and-sack-of-gifts"
+    },
+    {
+      "id": "story-Sun",
+      "format": "story",
+      "day": "2026-12-06",
+      "time": "09:00",
+      "photo": "1EfUDdtxil5XIMnTpkrCJmDPErmT0-_pD",
+      "item": {
+        "name": "Tub Topper - Christmas - Santa with Nice List - Finished.png",
+        "title": "Tub Topper - Christmas - Santa with Nice List",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3402717,
+        "md5": "a7822735e9a8215107eaa42ea093510e",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "3 chocolate tub stickers ordered by a mum for her parents and siblings",
+        "hook_score": 92,
+        "hook_options": [
+          {
+            "hook": "Stop giving plain chocolate tubs that look like every other gift",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tub stickers ordered by a mum for her parents and siblings",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 7,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "Christmas Santa with Nice List tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. Dispatched within 24 hours, UK only.",
+        "ig_caption": "3 chocolate tub stickers ordered by a mum for her parents and siblings\n\nChristmas Santa with Nice List tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. Dispatched within 24 hours, UK only.\n\nSend this to the friend who still hand-writes every tag.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "template",
+        "pin_title": "Chocolate tub sticker with name and favourite thing",
+        "pin_description": "Chocolate tub sticker to turn a plain tub into a personal gift. Perfect for mums and families giving chocolate tubs as gifts this Christmas. Add a name and favourite thing to your chocolate tub topper. thepolarbearsgrotto.co.uk",
+        "story_line": "Turn a chocolate tub into a personal gift.",
+        "tip": "Wrap a ribbon around your chocolate tub to make it look extra special.",
+        "tiktok_caption": "3 chocolate tub stickers ordered by a mum for her parents and siblings. Christmas Santa with Nice List tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Send this to the friend who still hand-writes every tag",
+        "search_words": [
+          "chocolate tub",
+          "tub topper",
+          "personal gift"
+        ],
+        "qc_score": 88,
+        "qc_parts": {
+          "hook": 28,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 5,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper', repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "story-Sun.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-santa-with-nice-list-and-sack-of-gifts"
+    }
+  ],
+  "held": [],
+  "notes": [
+    "Not enough unused videos for the Thu reel.",
+    "Not enough unused videos for the Sat reel."
+  ],
+  "library_left": {
+    "videos": 0,
+    "photos": 17
+  },
+  "live": true,
+  "extra": false,
+  "swap": null
+}
