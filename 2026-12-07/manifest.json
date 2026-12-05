@@ -1,0 +1,3044 @@
+{
+  "week_start": "2026-12-07",
+  "season": {
+    "name": "Christmas",
+    "date": "2026-12-25",
+    "products": [
+      "gift tags",
+      "chocolate tub toppers",
+      "baubles",
+      "prints",
+      "place mats"
+    ],
+    "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+  },
+  "posts": [
+    {
+      "id": "lastorder-1-photo",
+      "format": "photo",
+      "day": "2026-12-07",
+      "time": "12:30",
+      "item": {
+        "title": "Order by Wednesday 16 December",
+        "name": "Order by Wednesday 16 December",
+        "product": "Notice"
+      },
+      "text": {
+        "hook": "Order by Wednesday 16 December",
+        "ig_caption": "Christmas last order date: Wednesday 16 December.\n\nEverything is dispatched within 24 hours by Royal Mail Tracked 48, so order by the 16th and it will arrive before Christmas. UK only.\n\nSave this so you don't miss it.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "story_line": "",
+        "pin_title": "Christmas last order date: Wednesday 16 December",
+        "pin_description": "Personalised Christmas gifts, gift tags and tub toppers from The Polar Bear's Grotto. Order by Wednesday 16 December for UK delivery before Christmas.",
+        "qc_score": 100,
+        "qc_notes": []
+      },
+      "files": {
+        "image": "lastorder-1-photo.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk"
+    },
+    {
+      "id": "lastorder-1-story",
+      "format": "story",
+      "day": "2026-12-07",
+      "time": "12:30",
+      "item": {
+        "title": "Order by Wednesday 16 December",
+        "name": "Order by Wednesday 16 December",
+        "product": "Notice"
+      },
+      "text": {
+        "hook": "Order by Wednesday 16 December",
+        "ig_caption": "Christmas last order date: Wednesday 16 December.\n\nEverything is dispatched within 24 hours by Royal Mail Tracked 48, so order by the 16th and it will arrive before Christmas. UK only.\n\nSave this so you don't miss it.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "story_line": "",
+        "pin_title": "Christmas last order date: Wednesday 16 December",
+        "pin_description": "Personalised Christmas gifts, gift tags and tub toppers from The Polar Bear's Grotto. Order by Wednesday 16 December for UK delivery before Christmas.",
+        "qc_score": 100,
+        "qc_notes": []
+      },
+      "files": {
+        "image": "lastorder-1-story.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk"
+    },
+    {
+      "id": "lastorder-1-pin",
+      "format": "pin",
+      "day": "2026-12-07",
+      "time": "12:30",
+      "item": {
+        "title": "Order by Wednesday 16 December",
+        "name": "Order by Wednesday 16 December",
+        "product": "Notice"
+      },
+      "text": {
+        "hook": "Order by Wednesday 16 December",
+        "ig_caption": "Christmas last order date: Wednesday 16 December.\n\nEverything is dispatched within 24 hours by Royal Mail Tracked 48, so order by the 16th and it will arrive before Christmas. UK only.\n\nSave this so you don't miss it.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "story_line": "",
+        "pin_title": "Christmas last order date: Wednesday 16 December",
+        "pin_description": "Personalised Christmas gifts, gift tags and tub toppers from The Polar Bear's Grotto. Order by Wednesday 16 December for UK delivery before Christmas.",
+        "qc_score": 100,
+        "qc_notes": []
+      },
+      "files": {
+        "image": "lastorder-1-pin.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk"
+    },
+    {
+      "id": "reel-Tue",
+      "format": "reel",
+      "day": "2026-12-08",
+      "time": "18:30",
+      "video": "1eoBag_fVroBr7K28PwM80BnQDsjYDnHY",
+      "finished_photo": null,
+      "finished_video": null,
+      "item": {
+        "name": "Colouring Book - Gamer - Making 2.mp4",
+        "title": "Colouring Book - Gamer",
+        "product": "Colouring books",
+        "kind": "video",
+        "mime": "video/mp4",
+        "size": 18358306,
+        "md5": "36fd6c2a70eaae1efdbb74b1c58f63e3",
+        "added": "2026-12-05",
+        "excluded": false,
+        "ai_made": true
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook",
+        "pinterest_video",
+        "tiktok"
+      ],
+      "text": {
+        "hook": "One rain day 2 bored kids 3 gaming pages",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "One rain day 2 bored kids 3 gaming pages",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "4 hours on the console is too much",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "3 rainy-day saves for the school holidays",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Swap 2 hours of screens for quiet pens",
+            "score": 79,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop the holiday screen time battles",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This gamer colouring book is made for children who love video games. It gives little ones screen-free fun on rainy days, school holidays or long car rides. Kids can colour fun gaming scenes whenever they need some quiet time.",
+        "ig_caption": "One rain day 2 bored kids 3 gaming pages\n\nThis gamer colouring book is made for children who love video games. It gives little ones screen-free fun on rainy days, school holidays or long car rides. Kids can colour fun gaming scenes whenever they need some quiet time.\n\nSend this to a parent with a long car journey coming up.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Gamer Colouring Book for Kids | Screen-Free Fun for Children",
+        "pin_description": "Our gamer colouring book is perfect for children on rainy days. Keep kids busy with fun colouring pages and screen-free travel fun without needing screens. Find gifts for young gamers at thepolarbearsgrotto.co.uk",
+        "story_line": "Screen-free gamer colouring fun for kids",
+        "tip": "Pair a new colouring book with a fresh pack of colouring pencils for an easy gift.",
+        "tiktok_caption": "One rain day 2 bored kids 3 gaming pages. This gamer colouring book is a fun screen-free activity for children who love video games. thepolarbearsgrotto.co.uk #colouringbook #gamergift #screenfreekids #kidsactivities",
+        "ask_line": "Send this to a parent with a long car journey coming up",
+        "search_words": [
+          "gamer colouring book",
+          "screen-free fun",
+          "quiet time"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: journey"
+        ]
+      },
+      "files": {
+        "video": "reel-Tue.mp4",
+        "cover": "reel-Tue-cover.jpg",
+        "cover_offset_ms": 16600,
+        "seconds": 20.4,
+        "tiktok_video": "tiktok-reel-Tue.mp4"
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/colouring-book-gamer"
+    },
+    {
+      "id": "reel-Thu",
+      "format": "reel",
+      "day": "2026-12-10",
+      "time": "18:30",
+      "video": "1PqckfzvNDl4jOFLVVCnTwEMVK0FVmfHA",
+      "finished_photo": "1FDWGQAeepsl2T_LXRowRH1DZwxkxRxaI",
+      "finished_video": null,
+      "item": {
+        "name": "Tub Topper - Christmas - Hedgehog with Christmas Lights - Making.mp4",
+        "title": "Tub Topper - Christmas - Hedgehog with Christmas Lights",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "video",
+        "mime": "video/mp4",
+        "size": 24946564,
+        "md5": "26f40d3a4a482e9d13de0aeac0a7b713",
+        "added": "2026-12-05",
+        "excluded": false,
+        "ai_made": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "tiktok"
+      ],
+      "text": {
+        "hook": "Nobody tells you a plain chocolate tub looks lazy",
+        "hook_score": 91,
+        "hook_options": [
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a plain chocolate tub looks lazy",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to hand-write every tub label",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "A plain tub of chocolates feels so impersonal",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This printed hedgehog tub topper is made for mums and families giving chocolate tubs as gifts. It features a hedgehog with Christmas lights and a name to make any chocolate tub personal. It comes in a standard size, and there is also a 17.5 cm size for larger tubs.",
+        "ig_caption": "Nobody tells you a plain chocolate tub looks lazy\n\nThis printed hedgehog tub topper is made for mums and families giving chocolate tubs as gifts. It features a hedgehog with Christmas lights and a name to make any chocolate tub personal. It comes in a standard size, and there is also a 17.5 cm size for larger tubs.\n\nTell me in the comments: who's on your list this year?\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "comment",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Chocolate Tub Topper | Christmas Hedgehog Sticker",
+        "pin_description": "Personalised chocolate tub toppers make lovely Christmas tub stickers for friends and family. Turn a simple sweet treat into special chocolate tub gifts with this cute hedgehog design. Also available in 17.5 cm for larger tubs. Dispatched within 24 hours at thepolarbearsgrotto.co.uk",
+        "story_line": "Cute hedgehog toppers for Christmas chocolate tubs",
+        "tip": "Wipe the plastic tub lid with a dry cloth before sticking your label on so it stays firmly in place.",
+        "tiktok_caption": "Nobody tells you a plain chocolate tub looks lazy. This personalised hedgehog chocolate tub topper is a printed sticker made for mums and families wanting to make sweet gifts extra personal. thepolarbearsgrotto.co.uk #ChocolateTubTopper #PersonalisedGiftsUK #ChristmasTubSticker #HedgehogGifts",
+        "ask_line": "Tell me in the comments: who's on your list this year?",
+        "search_words": [
+          "tub topper",
+          "chocolate tubs",
+          "larger tubs"
+        ],
+        "qc_score": 97,
+        "qc_parts": {
+          "hook": 27,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "video": "reel-Thu.mp4",
+        "cover": "reel-Thu-cover.jpg",
+        "cover_offset_ms": 16600,
+        "seconds": 20.4,
+        "tiktok_video": "tiktok-reel-Thu.mp4"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-hedgehog-with-christmas-lights"
+    },
+    {
+      "id": "reel-Fri",
+      "format": "reel",
+      "day": "2026-12-11",
+      "time": "18:30",
+      "video": "1yfIyoM9L-bsm5xYtVAuVSp4VI1cFEHpX",
+      "finished_photo": "1ORu2E0Ro0Cp_QzvK971BIRV1jOTEUYIV",
+      "finished_video": null,
+      "item": {
+        "name": "Snowman Placemat - Christmas - Making.mp4",
+        "title": "Snowman Placemat - Christmas",
+        "product": "Personalised Christmas place mats",
+        "kind": "video",
+        "mime": "video/mp4",
+        "size": 18291032,
+        "md5": "f4ed85650c96257f512aac997abde18a",
+        "added": "2026-12-05",
+        "excluded": false,
+        "ai_made": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook",
+        "pinterest_video",
+        "tiktok"
+      ],
+      "text": {
+        "hook": "Nobody tells you lunch takes 30 mins",
+        "hook_score": 91,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you lunch takes 30 mins",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Kids bored while you cook 20 sprouts",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop bored kids at the Christmas table",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop sprouts burning while kids fuss",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you Grandad gets restless",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This personalised snowman placemat is printed on A4 paper and laminated for Christmas lunch. Kids and even Grandad can draw on it with washable pens while you dish up the food. It wipes clean so you can reuse it at the table next year.",
+        "ig_caption": "Nobody tells you lunch takes 30 mins\n\nThis personalised snowman placemat is printed on A4 paper and laminated for Christmas lunch. Kids and even Grandad can draw on it with washable pens while you dish up the food. It wipes clean so you can reuse it at the table next year.\n\nSave this for when the sprouts are on.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Christmas placemat for kids and family table",
+        "pin_description": "Personalised Christmas placemat for the holiday table. Wipe-clean Christmas place mats keep kids busy at dinner. Order a personalised table mat for family at thepolarbearsgrotto.co.uk",
+        "story_line": "Keep kids busy at Christmas lunch",
+        "tip": "Set out washable pens before dinner so children can draw straight away.",
+        "tiktok_caption": "Nobody tells you lunch takes 30 mins. This personalised wipe-clean snowman placemat keeps kids and grown-ups occupied at the table while Christmas lunch is dished up. thepolarbearsgrotto.co.uk #ChristmasPlacemat #ChristmasTableKids #PersonalisedPlacemat #ChristmasLunchFun",
+        "ask_line": "Save this for when the sprouts are on",
+        "search_words": [
+          "placemat",
+          "table",
+          "place mats"
+        ],
+        "qc_score": 97,
+        "qc_parts": {
+          "hook": 27,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "video": "reel-Fri.mp4",
+        "cover": "reel-Fri-cover.jpg",
+        "cover_offset_ms": 14200,
+        "seconds": 18.0,
+        "tiktok_video": "tiktok-reel-Fri.mp4"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-christmas-placemat-wipeable"
+    },
+    {
+      "id": "reel-Sun",
+      "format": "reel",
+      "day": "2026-12-13",
+      "time": "18:30",
+      "video": "1mmu4I5OhHW2BbeJFW-y0sHJXbN8O6lWH",
+      "finished_photo": "1FwbEQWtFrhm8_1bOpHQpfLppMarldZaN",
+      "finished_video": "1sSLo7mVuQybEAGeFYmkXTxm-ydRpQvrA",
+      "item": {
+        "name": "Activity Book - Design your own gaming world - making.mp4",
+        "title": "Activity Book - Design your own gaming world",
+        "product": "Activity books",
+        "kind": "video",
+        "mime": "video/mp4",
+        "size": 34553193,
+        "md5": "4cdd4897cf6153fadab9ea08bb0270cf",
+        "added": "2026-12-05",
+        "excluded": false,
+        "ai_made": true
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook",
+        "pinterest_video",
+        "tiktok"
+      ],
+      "text": {
+        "hook": "One screen, 2 bored kids, 0 quiet time",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "One screen, 2 bored kids, 0 quiet time",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to pack 5 screens for car trips",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "3 hours in the car with no screen is tough",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Too much screen time on one rainy day",
+            "score": 79,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how hard screen-free travel is",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This gaming activity book is made for children who love video games. It includes drawing, colouring and puzzles with a set of 12 colouring pencils. It makes a great Christmas gift and stocking filler for quiet, screen-free fun.",
+        "ig_caption": "One screen, 2 bored kids, 0 quiet time\n\nThis gaming activity book is made for children who love video games. It includes drawing, colouring and puzzles with a set of 12 colouring pencils. It makes a great Christmas gift and stocking filler for quiet, screen-free fun.\n\nSend this to someone who always leaves wrapping to the last minute.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Gaming Activity Book for Children | Screen-Free Fun",
+        "pin_description": "This gaming activity book for children is packed with creative drawing and puzzles. A fun screen-free activity book that makes brilliant stocking fillers and Christmas gifts for kids. Includes pencils. Find yours at thepolarbearsgrotto.co.uk",
+        "story_line": "Screen-free gaming fun for little gamers",
+        "tip": "Pair an activity book with fresh pencils so children can start playing straight away.",
+        "tiktok_caption": "One screen, 2 bored kids, 0 quiet time. This gaming activity book is a fun screen-free stocking filler for children who love video games. thepolarbearsgrotto.co.uk #ActivityBook #GamingKids #StockingFillers #ScreenFreeKids",
+        "ask_line": "Send this to someone who always leaves wrapping to the last minute",
+        "search_words": [
+          "gaming activity book",
+          "Christmas gift",
+          "stocking filler"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "video": "reel-Sun.mp4",
+        "cover": "reel-Sun-cover.jpg",
+        "cover_offset_ms": 16600,
+        "seconds": 20.4,
+        "tiktok_video": "tiktok-reel-Sun.mp4"
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/activity-book-design-your-own-gaming-world"
+    },
+    {
+      "id": "carousel-Wed",
+      "format": "carousel",
+      "day": "2026-12-09",
+      "time": "18:30",
+      "photos": [
+        "1gwjQONkA-1w16iqd4PmxK0yTnZi9n7SM",
+        "1ySnSf_Tdl7S4sosVVHPqX22nlTv6xl-_"
+      ],
+      "item": {
+        "name": "Tub Topper - Christmas - Gingerbread family with Son - Finished.png",
+        "title": "Tub Topper - Christmas - Gingerbread family with Son",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3390089,
+        "md5": "9b97910837e39cc80114af7b17e5c047",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "2 reasons a plain tub of chocolates feels like an afterthought",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "2 reasons a plain tub of chocolates feels like an afterthought",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how plain a supermarket chocolate tub looks as a gift",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 7,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This gingerbread family with son chocolate tub sticker turns a sweet treat into a personal gift. It is made for mums and families giving chocolate tubs as presents this Christmas. The printed tub topper is also available in a 17.5 cm size for larger tubs.",
+        "ig_caption": "2 reasons a plain tub of chocolates feels like an afterthought\n\nThis gingerbread family with son chocolate tub sticker turns a sweet treat into a personal gift. It is made for mums and families giving chocolate tubs as presents this Christmas. The printed tub topper is also available in a 17.5 cm size for larger tubs.\n\nWhich design would you pick? Tell me below.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "comment",
+        "caption_source": "gemini",
+        "pin_title": "Personalised chocolate tub stickers, gingerbread family topper",
+        "pin_description": "Personalised chocolate tub stickers turn any tub into a thoughtful present for Christmas. These gingerbread family chocolate tub toppers are perfect for mums giving sweet treats. Find yours at thepolarbearsgrotto.co.uk",
+        "story_line": "Gingerbread family chocolate tub toppers for Christmas",
+        "tip": "Pop a personalised topper on a sweet tub so everyone knows whose treats are whose.",
+        "tiktok_caption": "2 reasons a plain tub of chocolates feels like an afterthought. This gingerbread family chocolate tub topper is a printed sticker made for mums and families giving sweet tubs as gifts. thepolarbearsgrotto.co.uk #chocolatetubtopper #personalisedstickers #christmasgifts #familytreats",
+        "ask_line": "Which design would you pick? Tell me below",
+        "search_words": [
+          "chocolate tub sticker",
+          "chocolate tubs",
+          "tub topper"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "slides": [
+          "carousel-Wed-1.png",
+          "carousel-Wed-2.png",
+          "carousel-Wed-3.png",
+          "carousel-Wed-4.png",
+          "carousel-Wed-5.png"
+        ]
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-gingerbread-family-with-boy"
+    },
+    {
+      "id": "photo-Mon",
+      "format": "photo",
+      "day": "2026-12-07",
+      "time": "18:30",
+      "photo": "1np7Dg1RBtRxgLSP1ylND0U-DOTDKNlzz",
+      "item": {
+        "name": "Activity Book - Design your own gaming world - Finished.jpg",
+        "title": "Activity Book - Design your own gaming world",
+        "product": "Activity books",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 838284,
+        "md5": "d82f3544a40fbc43d73ca697f4bd9965",
+        "added": "2026-12-05",
+        "excluded": false,
+        "ai_made": true
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "One rainy day, 2 bored kids, and zero screen-free ideas left",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "One rainy day, 2 bored kids, and zero screen-free ideas left",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "One activity book, one quiet afternoon away from screens",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stuck inside on wet days with one bored gamer and no ideas",
+            "score": 79,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how hard screen-free time is on wet afternoons",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop fighting over the console controller on rainy school holiday afternoons",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This gaming activity book is made for children who love video games. The 23-page activity book is packed with drawing challenges, puzzles and 12 colouring pencils for screen-free entertainment on rainy days. It is a fun choice for stocking fillers in the run-up to Christmas.",
+        "ig_caption": "One rainy day, 2 bored kids, and zero screen-free ideas left\n\nThis gaming activity book is made for children who love video games. The 23-page activity book is packed with drawing challenges, puzzles and 12 colouring pencils for screen-free entertainment on rainy days. It is a fun choice for stocking fillers in the run-up to Christmas.\n\nSave this for when the wrapping starts.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Gaming Activity Book for Children | Screen-Free Fun",
+        "pin_description": "Gaming activity book for children packed with creative drawing and puzzles. These printed activity books make brilliant stocking fillers and keep little ones busy on rainy days without screens. Comes with 12 colouring pencils. Find yours at thepolarbearsgrotto.co.uk",
+        "story_line": "Screen-free gaming fun for rainy days",
+        "tip": "Wrap activity books with a fresh pack of pencils so children can start playing straight away.",
+        "tiktok_caption": "One rainy day, 2 bored kids, and zero screen-free ideas left. Our Design your own gaming world activity book is packed with drawing, colouring and puzzles. Perfect for rainy afternoons, school holidays and travel. thepolarbearsgrotto.co.uk #colouringbook #kidsactivities #rainydayideas #ukcraft",
+        "ask_line": "Save this for when the wrapping starts",
+        "search_words": [
+          "activity book",
+          "gaming activity book",
+          "stocking fillers"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "photo-Mon.png"
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/activity-book-design-your-own-gaming-world"
+    },
+    {
+      "id": "photo-Thu",
+      "format": "photo",
+      "day": "2026-12-10",
+      "time": "18:30",
+      "photo": "1pqS__hL1qwdNbNQtCoPiGImxtqbQdS3F",
+      "item": {
+        "name": "Tub Topper - Christmas - Gingerbread family with Son and Daughter - Finished.png",
+        "title": "Tub Topper - Christmas - Gingerbread family with Son and Daughter",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3516149,
+        "md5": "b4735ed2da7af10490ce7bd099b69a4a",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "Stop spending hours hand-writing gift tags for every Christmas chocolate tub",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Stop spending hours hand-writing gift tags for every Christmas chocolate tub",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "One generic gift, 2 names, 0 hand-written tags on this chocolate tub",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "This personalised gingerbread family tub topper turns a simple tub of chocolates into a thoughtful gift. It features a festive gingerbread design with a son and daughter, printed with their names. It is made for mums and families giving chocolate tubs as gifts this Christmas.",
+        "ig_caption": "Stop spending hours hand-writing gift tags for every Christmas chocolate tub\n\nThis personalised gingerbread family tub topper turns a simple tub of chocolates into a thoughtful gift. It features a festive gingerbread design with a son and daughter, printed with their names. It is made for mums and families giving chocolate tubs as gifts this Christmas.\n\nSend this to the friend who still hand-writes every tag.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Chocolate Tub Topper Gingerbread Family Christmas Sticker",
+        "pin_description": "Chocolate tub topper: Christmas Gingerbread family with Son and Daughter tub topper. Stickers for the top of a chocolate tub, with their name and favourite thing on. Turns a tub of chocolates into a personal gift. Dispatched within 24 hours, UK only. thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised gingerbread family chocolate tub toppers",
+        "tip": "Keep spare sweet tubs tucked away early so you are never caught out by unexpected festive guests.",
+        "tiktok_caption": "Stop spending hours hand-writing gift tags for every Christmas chocolate tub. Christmas Gingerbread family with Son and Daughter tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Send this to the friend who still hand-writes every tag",
+        "search_words": [
+          "tub topper",
+          "tub of chocolates",
+          "chocolate tubs"
+        ],
+        "qc_score": 90,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 5,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper', repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "photo-Thu.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-gingerbread-family-with-boy-and-girl"
+    },
+    {
+      "id": "photo-Sat",
+      "format": "photo",
+      "day": "2026-12-12",
+      "time": "18:30",
+      "photo": "1aL4AuWts93L70OQG_eLlecexyBFqIhzc",
+      "item": {
+        "name": "Tub Topper - Christmas - Tree with Gifts - Finished.png",
+        "title": "Tub Topper - Christmas - Tree with Gifts",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 4059901,
+        "md5": "8f27deacd295ea7a15915dd2a65701fd",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "Stop wasting time hand-writing gift labels on chocolate tubs this Christmas",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Stop wasting time hand-writing gift labels on chocolate tubs this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "One mum ordered three chocolate tub stickers for her parents and siblings",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "3 reasons a plain chocolate tub feels like a last-minute present",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "This personalised chocolate tub topper features a festive tree with gifts to make your sweet tub feel special. It is made for mums and families giving chocolate tubs as gifts without spending time writing labels. Each sticker comes printed with their name and also comes in a 17.5 cm size for larger tubs.",
+        "ig_caption": "Stop wasting time hand-writing gift labels on chocolate tubs this Christmas\n\nThis personalised chocolate tub topper features a festive tree with gifts to make your sweet tub feel special. It is made for mums and families giving chocolate tubs as gifts without spending time writing labels. Each sticker comes printed with their name and also comes in a 17.5 cm size for larger tubs.\n\nTell me in the comments: who's on your list this year?\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "comment",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Chocolate Tub Topper Christmas Tree Sticker",
+        "pin_description": "Personalised chocolate tub topper with a festive Christmas tree design. These chocolate tub stickers turn a simple tub of chocolates into a thoughtful gift for family. Also available in a 17.5 cm size for larger tubs. Dispatched within 24 hours at thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised Christmas tree chocolate tub toppers",
+        "tip": "Keep a list of who likes dark or milk chocolate before buying family tubs.",
+        "tiktok_caption": "Stop wasting time hand-writing gift labels on chocolate tubs this Christmas. This personalised Christmas tree chocolate tub topper is made for mums and families who want an easy, personal gift without writing labels by hand. thepolarbearsgrotto.co.uk #chocolatetubtopper #tubtoppers #christmasgiftsuk #personalisedstickers",
+        "ask_line": "Tell me in the comments: who's on your list this year?",
+        "search_words": [
+          "chocolate tub topper",
+          "sweet tub",
+          "tub of chocolates"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "photo-Sat.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-christmas-tree-with-gifts"
+    },
+    {
+      "id": "pin-Mon",
+      "format": "pin",
+      "day": "2026-12-07",
+      "time": "20:00",
+      "photo": "1mEgI1qgOyhHzCgCaVXcum_50TEEaAQqv",
+      "item": {
+        "name": "Tub Topper - Christmas - Robin - Finished.png",
+        "title": "Tub Topper - Christmas - Robin",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3879559,
+        "md5": "c953424bf3f3e103b224234e188ab8f2",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "2 reasons a plain tub of sweets feels like a last-minute panic",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "2 reasons a plain tub of sweets feels like a last-minute panic",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how boring a plain chocolate tub looks under the tree",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 7,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This personalised robin tub topper turns a standard tub into a thoughtful present. It is made for mums and families giving chocolate tubs as gifts to friends and relatives. You can add their name to make the chocolate tub feel extra special.",
+        "ig_caption": "2 reasons a plain tub of sweets feels like a last-minute panic\n\nThis personalised robin tub topper turns a standard tub into a thoughtful present. It is made for mums and families giving chocolate tubs as gifts to friends and relatives. You can add their name to make the chocolate tub feel extra special.\n\nSave this so you have it in December.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Robin Chocolate Tub Topper | Christmas Gift Sticker",
+        "pin_description": "Personalised chocolate tub topper featuring a festive robin design. This Christmas tub sticker turns simple sweet gifts into keepsakes for family and friends. Also available in a 17.5 cm size for larger tubs. Dispatched within 24 hours at thepolarbearsgrotto.co.uk.",
+        "story_line": "Turn a chocolate tub into a personal gift",
+        "tip": "Wrap heavy chocolate tubs at the bottom of gift bags so they stay flat and sturdy.",
+        "tiktok_caption": "2 reasons a plain tub of sweets feels like a last-minute panic. Christmas Robin tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Save this so you have it in December",
+        "search_words": [
+          "tub topper",
+          "chocolate tubs",
+          "chocolate tub"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "pin-Mon.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-robin-and-holly"
+    },
+    {
+      "id": "story-Mon",
+      "format": "story",
+      "day": "2026-12-07",
+      "time": "09:00",
+      "photo": "1mEgI1qgOyhHzCgCaVXcum_50TEEaAQqv",
+      "item": {
+        "name": "Tub Topper - Christmas - Robin - Finished.png",
+        "title": "Tub Topper - Christmas - Robin",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3879559,
+        "md5": "c953424bf3f3e103b224234e188ab8f2",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "2 reasons a plain tub of sweets feels like a last-minute panic",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "2 reasons a plain tub of sweets feels like a last-minute panic",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how boring a plain chocolate tub looks under the tree",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 7,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This personalised robin tub topper turns a standard tub into a thoughtful present. It is made for mums and families giving chocolate tubs as gifts to friends and relatives. You can add their name to make the chocolate tub feel extra special.",
+        "ig_caption": "2 reasons a plain tub of sweets feels like a last-minute panic\n\nThis personalised robin tub topper turns a standard tub into a thoughtful present. It is made for mums and families giving chocolate tubs as gifts to friends and relatives. You can add their name to make the chocolate tub feel extra special.\n\nSave this so you have it in December.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Robin Chocolate Tub Topper | Christmas Gift Sticker",
+        "pin_description": "Personalised chocolate tub topper featuring a festive robin design. This Christmas tub sticker turns simple sweet gifts into keepsakes for family and friends. Also available in a 17.5 cm size for larger tubs. Dispatched within 24 hours at thepolarbearsgrotto.co.uk.",
+        "story_line": "Turn a chocolate tub into a personal gift",
+        "tip": "Wrap heavy chocolate tubs at the bottom of gift bags so they stay flat and sturdy.",
+        "tiktok_caption": "2 reasons a plain tub of sweets feels like a last-minute panic. Christmas Robin tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Save this so you have it in December",
+        "search_words": [
+          "tub topper",
+          "chocolate tubs",
+          "chocolate tub"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "story-Mon.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-robin-and-holly"
+    },
+    {
+      "id": "pin-Tue",
+      "format": "pin",
+      "day": "2026-12-08",
+      "time": "20:00",
+      "photo": "1JcmarERiNgbn7g-mThV0Zf502UEkTc5N",
+      "item": {
+        "name": "Tub Topper - Christmas - Fox - Finished.png",
+        "title": "Tub Topper - Christmas - Fox",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3732284,
+        "md5": "0235e29a2fd3f294f7f7f8fbd876a2bb",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "3 reasons a plain chocolate tub looks like a rushed afterthought",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "3 reasons a plain chocolate tub looks like a rushed afterthought",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to hand-write labels to make chocolate tubs personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "This printed fox tub topper turns an ordinary chocolate tub into a personal gift with their name on top. It is made for mums and families giving chocolate tubs to loved ones this Christmas. It comes in a standard size, plus a 17.5 cm size for larger tubs.",
+        "ig_caption": "3 reasons a plain chocolate tub looks like a rushed afterthought\n\nThis printed fox tub topper turns an ordinary chocolate tub into a personal gift with their name on top. It is made for mums and families giving chocolate tubs to loved ones this Christmas. It comes in a standard size, plus a 17.5 cm size for larger tubs.\n\nSave this for when the wrapping starts.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised chocolate tub topper with Christmas fox design",
+        "pin_description": "Personalised chocolate tub toppers turn plain tubs into thoughtful presents. Add a name to this festive fox Christmas tub sticker. Also available in a 17.5 cm size for larger tubs. Dispatched within 24 hours in the UK. thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised fox chocolate tub topper for Christmas",
+        "tip": "Keep a roll of sticky tape in your pocket while wrapping so you never lose it.",
+        "tiktok_caption": "3 reasons a plain chocolate tub looks like a rushed afterthought. This printed fox tub topper turns an ordinary chocolate tub into a personal gift for mums and families giving Christmas treats. thepolarbearsgrotto.co.uk #tubtopper #chocolatetubtopper #personalisedstickers #christmasgifting",
+        "ask_line": "Save this for when the wrapping starts",
+        "search_words": [
+          "fox tub topper",
+          "chocolate tub",
+          "larger tubs"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "pin-Tue.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-fox"
+    },
+    {
+      "id": "story-Tue",
+      "format": "story",
+      "day": "2026-12-08",
+      "time": "09:00",
+      "photo": "1JcmarERiNgbn7g-mThV0Zf502UEkTc5N",
+      "item": {
+        "name": "Tub Topper - Christmas - Fox - Finished.png",
+        "title": "Tub Topper - Christmas - Fox",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3732284,
+        "md5": "0235e29a2fd3f294f7f7f8fbd876a2bb",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "3 reasons a plain chocolate tub looks like a rushed afterthought",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "3 reasons a plain chocolate tub looks like a rushed afterthought",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to hand-write labels to make chocolate tubs personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "This printed fox tub topper turns an ordinary chocolate tub into a personal gift with their name on top. It is made for mums and families giving chocolate tubs to loved ones this Christmas. It comes in a standard size, plus a 17.5 cm size for larger tubs.",
+        "ig_caption": "3 reasons a plain chocolate tub looks like a rushed afterthought\n\nThis printed fox tub topper turns an ordinary chocolate tub into a personal gift with their name on top. It is made for mums and families giving chocolate tubs to loved ones this Christmas. It comes in a standard size, plus a 17.5 cm size for larger tubs.\n\nSave this for when the wrapping starts.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised chocolate tub topper with Christmas fox design",
+        "pin_description": "Personalised chocolate tub toppers turn plain tubs into thoughtful presents. Add a name to this festive fox Christmas tub sticker. Also available in a 17.5 cm size for larger tubs. Dispatched within 24 hours in the UK. thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised fox chocolate tub topper for Christmas",
+        "tip": "Keep a roll of sticky tape in your pocket while wrapping so you never lose it.",
+        "tiktok_caption": "3 reasons a plain chocolate tub looks like a rushed afterthought. This printed fox tub topper turns an ordinary chocolate tub into a personal gift for mums and families giving Christmas treats. thepolarbearsgrotto.co.uk #tubtopper #chocolatetubtopper #personalisedstickers #christmasgifting",
+        "ask_line": "Save this for when the wrapping starts",
+        "search_words": [
+          "fox tub topper",
+          "chocolate tub",
+          "larger tubs"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "story-Tue.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-fox"
+    },
+    {
+      "id": "pin-Wed",
+      "format": "pin",
+      "day": "2026-12-09",
+      "time": "20:00",
+      "photo": "1g4WnJ1UBCEpqF2Ket_v-mYkWUR22AFvK",
+      "item": {
+        "name": "Tub Topper - Christmas - Pink Unicorn - Finished.png",
+        "title": "Tub Topper - Christmas - Pink Unicorn",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 4073715,
+        "md5": "c5bf324b3a4d67de3fdefb46c71eefec",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "Nobody tells you how generic a plain chocolate tub looks at Christmas",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you how generic a plain chocolate tub looks at Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop wasting time hand-writing labels onto every single Christmas sweet tub",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "This personalised pink unicorn chocolate tub topper turns a standard sweet tub into a thoughtful present with their name on it. It is made for mums and families giving chocolate tubs as gifts this Christmas. The printed sticker also comes in a 17.5 cm size for larger tubs.",
+        "ig_caption": "Nobody tells you how generic a plain chocolate tub looks at Christmas\n\nThis personalised pink unicorn chocolate tub topper turns a standard sweet tub into a thoughtful present with their name on it. It is made for mums and families giving chocolate tubs as gifts this Christmas. The printed sticker also comes in a 17.5 cm size for larger tubs.\n\nSave this for when the wrapping starts.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Chocolate Tub Topper, Pink Unicorn Christmas Sticker",
+        "pin_description": "Personalised chocolate tub toppers make gifting easy. Turn a plain sweet tub into a special unicorn Christmas gift with printed tub topper stickers for family. Available in a 17.5 cm size. Dispatched within 24 hours at thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised pink unicorn chocolate tub toppers",
+        "tip": "Stick labels onto tub lids before wrapping so you never mix up who gets what.",
+        "tiktok_caption": "Nobody tells you how generic a plain chocolate tub looks at Christmas. This personalised pink unicorn chocolate tub topper is made for mums and families giving sweet tubs as gifts this Christmas. thepolarbearsgrotto.co.uk #chocolatetubtopper #unicornchristmas #personalisedstickers #stockingfillersuk",
+        "ask_line": "Save this for when the wrapping starts",
+        "search_words": [
+          "chocolate tub topper",
+          "sweet tub",
+          "chocolate tubs"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "pin-Wed.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-unicorn"
+    },
+    {
+      "id": "story-Wed",
+      "format": "story",
+      "day": "2026-12-09",
+      "time": "09:00",
+      "photo": "1g4WnJ1UBCEpqF2Ket_v-mYkWUR22AFvK",
+      "item": {
+        "name": "Tub Topper - Christmas - Pink Unicorn - Finished.png",
+        "title": "Tub Topper - Christmas - Pink Unicorn",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 4073715,
+        "md5": "c5bf324b3a4d67de3fdefb46c71eefec",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "Nobody tells you how generic a plain chocolate tub looks at Christmas",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you how generic a plain chocolate tub looks at Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop wasting time hand-writing labels onto every single Christmas sweet tub",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "This personalised pink unicorn chocolate tub topper turns a standard sweet tub into a thoughtful present with their name on it. It is made for mums and families giving chocolate tubs as gifts this Christmas. The printed sticker also comes in a 17.5 cm size for larger tubs.",
+        "ig_caption": "Nobody tells you how generic a plain chocolate tub looks at Christmas\n\nThis personalised pink unicorn chocolate tub topper turns a standard sweet tub into a thoughtful present with their name on it. It is made for mums and families giving chocolate tubs as gifts this Christmas. The printed sticker also comes in a 17.5 cm size for larger tubs.\n\nSave this for when the wrapping starts.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Chocolate Tub Topper, Pink Unicorn Christmas Sticker",
+        "pin_description": "Personalised chocolate tub toppers make gifting easy. Turn a plain sweet tub into a special unicorn Christmas gift with printed tub topper stickers for family. Available in a 17.5 cm size. Dispatched within 24 hours at thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised pink unicorn chocolate tub toppers",
+        "tip": "Stick labels onto tub lids before wrapping so you never mix up who gets what.",
+        "tiktok_caption": "Nobody tells you how generic a plain chocolate tub looks at Christmas. This personalised pink unicorn chocolate tub topper is made for mums and families giving sweet tubs as gifts this Christmas. thepolarbearsgrotto.co.uk #chocolatetubtopper #unicornchristmas #personalisedstickers #stockingfillersuk",
+        "ask_line": "Save this for when the wrapping starts",
+        "search_words": [
+          "chocolate tub topper",
+          "sweet tub",
+          "chocolate tubs"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "story-Wed.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-unicorn"
+    },
+    {
+      "id": "pin-Thu",
+      "format": "pin",
+      "day": "2026-12-10",
+      "time": "20:00",
+      "photo": "1sTqI57Sy18uxx_6xxiogkFW5EHPuEk3W",
+      "item": {
+        "name": "Tub Topper - Christmas - Mouse posting - Finished.png",
+        "title": "Tub Topper - Christmas - Mouse posting",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3526776,
+        "md5": "d657e6d124b03757985e222e5ece9ba0",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "Nobody tells you a plain chocolate tub can look like an afterthought",
+        "hook_score": 91,
+        "hook_options": [
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a plain chocolate tub can look like an afterthought",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop wasting your evening hand-writing tags for every single chocolate tub",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This personalised chocolate tub topper features a cute Christmas mouse posting a letter. It is made for mums and families giving chocolate tubs as gifts this Christmas. The printed sticker turns a simple sweet tub into a thoughtful personal present.",
+        "ig_caption": "Nobody tells you a plain chocolate tub can look like an afterthought\n\nThis personalised chocolate tub topper features a cute Christmas mouse posting a letter. It is made for mums and families giving chocolate tubs as gifts this Christmas. The printed sticker turns a simple sweet tub into a thoughtful personal present.\n\nSave this for when the wrapping starts.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Chocolate Tub Topper | Christmas Mouse Sticker",
+        "pin_description": "Personalised chocolate tub toppers make gifting easy. Turn a plain sweet tub into a thoughtful present with this Christmas mouse chocolate tub sticker. Also available in a 17.5 cm size for larger tubs. Dispatched within 24 hours at thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised Christmas mouse chocolate tub toppers",
+        "tip": "Stick the label on before you tape the last fold, so it sits flat.",
+        "tiktok_caption": "Nobody tells you a plain chocolate tub can look like an afterthought. This personalised Christmas mouse chocolate tub topper is made for mums and families giving sweet tubs as gifts. thepolarbearsgrotto.co.uk #chocolatetub #tubtopper #christmasgifts #personalisedstickers",
+        "ask_line": "Save this for when the wrapping starts",
+        "search_words": [
+          "chocolate tub topper",
+          "chocolate tubs",
+          "sweet tub"
+        ],
+        "qc_score": 97,
+        "qc_parts": {
+          "hook": 27,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "pin-Thu.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-mouse-posting-in-a-letter-box"
+    },
+    {
+      "id": "story-Thu",
+      "format": "story",
+      "day": "2026-12-10",
+      "time": "09:00",
+      "photo": "1sTqI57Sy18uxx_6xxiogkFW5EHPuEk3W",
+      "item": {
+        "name": "Tub Topper - Christmas - Mouse posting - Finished.png",
+        "title": "Tub Topper - Christmas - Mouse posting",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3526776,
+        "md5": "d657e6d124b03757985e222e5ece9ba0",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "Nobody tells you a plain chocolate tub can look like an afterthought",
+        "hook_score": 91,
+        "hook_options": [
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a plain chocolate tub can look like an afterthought",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop wasting your evening hand-writing tags for every single chocolate tub",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This personalised chocolate tub topper features a cute Christmas mouse posting a letter. It is made for mums and families giving chocolate tubs as gifts this Christmas. The printed sticker turns a simple sweet tub into a thoughtful personal present.",
+        "ig_caption": "Nobody tells you a plain chocolate tub can look like an afterthought\n\nThis personalised chocolate tub topper features a cute Christmas mouse posting a letter. It is made for mums and families giving chocolate tubs as gifts this Christmas. The printed sticker turns a simple sweet tub into a thoughtful personal present.\n\nSave this for when the wrapping starts.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Chocolate Tub Topper | Christmas Mouse Sticker",
+        "pin_description": "Personalised chocolate tub toppers make gifting easy. Turn a plain sweet tub into a thoughtful present with this Christmas mouse chocolate tub sticker. Also available in a 17.5 cm size for larger tubs. Dispatched within 24 hours at thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised Christmas mouse chocolate tub toppers",
+        "tip": "Stick the label on before you tape the last fold, so it sits flat.",
+        "tiktok_caption": "Nobody tells you a plain chocolate tub can look like an afterthought. This personalised Christmas mouse chocolate tub topper is made for mums and families giving sweet tubs as gifts. thepolarbearsgrotto.co.uk #chocolatetub #tubtopper #christmasgifts #personalisedstickers",
+        "ask_line": "Save this for when the wrapping starts",
+        "search_words": [
+          "chocolate tub topper",
+          "chocolate tubs",
+          "sweet tub"
+        ],
+        "qc_score": 97,
+        "qc_parts": {
+          "hook": 27,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "story-Thu.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-mouse-posting-in-a-letter-box"
+    },
+    {
+      "id": "pin-Fri",
+      "format": "pin",
+      "day": "2026-12-11",
+      "time": "20:00",
+      "photo": "1I1i8Rl3_PQij26go6KzNN22DPbbPiTbo",
+      "item": {
+        "name": "Tub Topper - Christmas - Santa Sack - Finished.png",
+        "title": "Tub Topper - Christmas - Santa Sack",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 4110070,
+        "md5": "75f826bee82b1fe3b62bd1eed9a556b2",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "Stop wasting precious evening hours hand-writing labels for every family chocolate tub",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Stop wasting precious evening hours hand-writing labels for every family chocolate tub",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how dull a plain chocolate tub looks as a gift",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 7,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This personalised chocolate tub topper features a festive Santa sack design with their name and favourite thing on. It turns a standard tub of chocolates into a thoughtful Christmas present for mums and families giving chocolate tubs as gifts. Each printed sticker is also available in a 17.5 cm size for larger tubs.",
+        "ig_caption": "Stop wasting precious evening hours hand-writing labels for every family chocolate tub\n\nThis personalised chocolate tub topper features a festive Santa sack design with their name and favourite thing on. It turns a standard tub of chocolates into a thoughtful Christmas present for mums and families giving chocolate tubs as gifts. Each printed sticker is also available in a 17.5 cm size for larger tubs.\n\nSave this so you have it in December.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Chocolate Tub Topper | Santa Sack Christmas Sticker",
+        "pin_description": "Personalised chocolate tub stickers make gifting easy. Turn a plain tub into a thoughtful present with a Santa sack topper. These printed chocolate tub toppers can include a name and favourite thing. Dispatched within 24 hours at thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised Santa sack chocolate tub toppers",
+        "tip": "Store chocolate tubs in a cool, dry cupboard away from direct radiators before wrapping them.",
+        "tiktok_caption": "Stop wasting precious evening hours hand-writing labels for every family chocolate tub. Christmas Santa Sack tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Save this so you have it in December",
+        "search_words": [
+          "chocolate tub topper",
+          "tub of chocolates",
+          "chocolate tubs"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "pin-Fri.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-santa-sack-of-gifts"
+    },
+    {
+      "id": "story-Fri",
+      "format": "story",
+      "day": "2026-12-11",
+      "time": "09:00",
+      "photo": "1I1i8Rl3_PQij26go6KzNN22DPbbPiTbo",
+      "item": {
+        "name": "Tub Topper - Christmas - Santa Sack - Finished.png",
+        "title": "Tub Topper - Christmas - Santa Sack",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 4110070,
+        "md5": "75f826bee82b1fe3b62bd1eed9a556b2",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "Stop wasting precious evening hours hand-writing labels for every family chocolate tub",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Stop wasting precious evening hours hand-writing labels for every family chocolate tub",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how dull a plain chocolate tub looks as a gift",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 7,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This personalised chocolate tub topper features a festive Santa sack design with their name and favourite thing on. It turns a standard tub of chocolates into a thoughtful Christmas present for mums and families giving chocolate tubs as gifts. Each printed sticker is also available in a 17.5 cm size for larger tubs.",
+        "ig_caption": "Stop wasting precious evening hours hand-writing labels for every family chocolate tub\n\nThis personalised chocolate tub topper features a festive Santa sack design with their name and favourite thing on. It turns a standard tub of chocolates into a thoughtful Christmas present for mums and families giving chocolate tubs as gifts. Each printed sticker is also available in a 17.5 cm size for larger tubs.\n\nSave this so you have it in December.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Chocolate Tub Topper | Santa Sack Christmas Sticker",
+        "pin_description": "Personalised chocolate tub stickers make gifting easy. Turn a plain tub into a thoughtful present with a Santa sack topper. These printed chocolate tub toppers can include a name and favourite thing. Dispatched within 24 hours at thepolarbearsgrotto.co.uk",
+        "story_line": "Personalised Santa sack chocolate tub toppers",
+        "tip": "Store chocolate tubs in a cool, dry cupboard away from direct radiators before wrapping them.",
+        "tiktok_caption": "Stop wasting precious evening hours hand-writing labels for every family chocolate tub. Christmas Santa Sack tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Save this so you have it in December",
+        "search_words": [
+          "chocolate tub topper",
+          "tub of chocolates",
+          "chocolate tubs"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "story-Fri.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-santa-sack-of-gifts"
+    },
+    {
+      "id": "pin-Sat",
+      "format": "pin",
+      "day": "2026-12-12",
+      "time": "20:00",
+      "photo": "1s5sEcY_KZ4SdbZhUua5AUCUjGed4hnsD",
+      "item": {
+        "name": "Tub Topper - Christmas - Bunny in Pink Coat - Finished.png",
+        "title": "Tub Topper - Christmas - Bunny in Pink Coat",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3558548,
+        "md5": "7d7004d76a21702f164def19691fecc0",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "2 reasons a plain chocolate tub looks like a rushed gift",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "2 reasons a plain chocolate tub looks like a rushed gift",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to hand-write labels on chocolate tubs this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "This printed Christmas chocolate tub topper features a sweet bunny in a pink coat personalised with their name. It is designed for mums and families giving chocolate tubs as gifts to make them feel truly personal. The printed topper transforms a simple chocolate tub without any need to hand-write labels.",
+        "ig_caption": "2 reasons a plain chocolate tub looks like a rushed gift\n\nThis printed Christmas chocolate tub topper features a sweet bunny in a pink coat personalised with their name. It is designed for mums and families giving chocolate tubs as gifts to make them feel truly personal. The printed topper transforms a simple chocolate tub without any need to hand-write labels.\n\nSave this for when the wrapping starts.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised chocolate tub topper with Christmas bunny in pink coat",
+        "pin_description": "Personalised chocolate tub topper featuring a cute Christmas bunny in a pink coat. This printed chocolate tub sticker turns a sweet tub into a personal gift. Also available in a 17.5 cm size for larger tubs. Dispatched within 24 hours from thepolarbearsgrotto.co.uk.",
+        "story_line": "Bunny in pink coat chocolate tub topper",
+        "tip": "Stick the label on before you tape the last fold, so it sits flat.",
+        "tiktok_caption": "2 reasons a plain chocolate tub looks like a rushed gift. Christmas Bunny in Pink Coat tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Save this for when the wrapping starts",
+        "search_words": [
+          "chocolate tub",
+          "tub topper",
+          "chocolate"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "pin-Sat.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-bunny-in-a-pink-outfit"
+    },
+    {
+      "id": "story-Sat",
+      "format": "story",
+      "day": "2026-12-12",
+      "time": "09:00",
+      "photo": "1s5sEcY_KZ4SdbZhUua5AUCUjGed4hnsD",
+      "item": {
+        "name": "Tub Topper - Christmas - Bunny in Pink Coat - Finished.png",
+        "title": "Tub Topper - Christmas - Bunny in Pink Coat",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3558548,
+        "md5": "7d7004d76a21702f164def19691fecc0",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "2 reasons a plain chocolate tub looks like a rushed gift",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "2 reasons a plain chocolate tub looks like a rushed gift",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to hand-write labels on chocolate tubs this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "This printed Christmas chocolate tub topper features a sweet bunny in a pink coat personalised with their name. It is designed for mums and families giving chocolate tubs as gifts to make them feel truly personal. The printed topper transforms a simple chocolate tub without any need to hand-write labels.",
+        "ig_caption": "2 reasons a plain chocolate tub looks like a rushed gift\n\nThis printed Christmas chocolate tub topper features a sweet bunny in a pink coat personalised with their name. It is designed for mums and families giving chocolate tubs as gifts to make them feel truly personal. The printed topper transforms a simple chocolate tub without any need to hand-write labels.\n\nSave this for when the wrapping starts.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised chocolate tub topper with Christmas bunny in pink coat",
+        "pin_description": "Personalised chocolate tub topper featuring a cute Christmas bunny in a pink coat. This printed chocolate tub sticker turns a sweet tub into a personal gift. Also available in a 17.5 cm size for larger tubs. Dispatched within 24 hours from thepolarbearsgrotto.co.uk.",
+        "story_line": "Bunny in pink coat chocolate tub topper",
+        "tip": "Stick the label on before you tape the last fold, so it sits flat.",
+        "tiktok_caption": "2 reasons a plain chocolate tub looks like a rushed gift. Christmas Bunny in Pink Coat tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Save this for when the wrapping starts",
+        "search_words": [
+          "chocolate tub",
+          "tub topper",
+          "chocolate"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "story-Sat.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-bunny-in-a-pink-outfit"
+    },
+    {
+      "id": "pin-Sun",
+      "format": "pin",
+      "day": "2026-12-13",
+      "time": "20:00",
+      "photo": "1e-ymWJOfC_UBo3BuQXiGz75QMyS8IYSa",
+      "item": {
+        "name": "Tub Topper - Christmas - Santa on his Sleigh - Finished.png",
+        "title": "Tub Topper - Christmas - Santa on his Sleigh",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3734873,
+        "md5": "ddb54cad43cadb0e7c9593abde18042d",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "2 reasons your Santa chocolate tub feels like a last-minute gift",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "2 reasons your Santa chocolate tub feels like a last-minute gift",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to hand-write labels on every chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "This Santa on his sleigh tub topper is a printed sticker for mums and families giving chocolate tubs as gifts. It turns a plain chocolate tub into a personal Christmas present with their name on top. It is also available in a 17.5 cm size for larger tubs.",
+        "ig_caption": "2 reasons your Santa chocolate tub feels like a last-minute gift\n\nThis Santa on his sleigh tub topper is a printed sticker for mums and families giving chocolate tubs as gifts. It turns a plain chocolate tub into a personal Christmas present with their name on top. It is also available in a 17.5 cm size for larger tubs.\n\nSave this so you have it in December.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Chocolate Tub Topper: Santa on His Sleigh Personalised Sticker",
+        "pin_description": "Personalised chocolate tub topper stickers turn a simple tub of chocolates into a thoughtful Christmas gift. Add their name to this Santa on his sleigh design. Also available in a 17.5 cm size for larger tubs. Dispatched within 24 hours at thepolarbearsgrotto.co.uk",
+        "story_line": "Turn a chocolate tub into something personal",
+        "tip": "Stick the label on before you tape the last fold, so it sits flat.",
+        "tiktok_caption": "2 reasons your Santa chocolate tub feels like a last-minute gift. Christmas Santa on his Sleigh tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Save this so you have it in December",
+        "search_words": [
+          "tub topper",
+          "printed sticker",
+          "chocolate tubs"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "pin-Sun.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-santa-on-his-sleigh"
+    },
+    {
+      "id": "story-Sun",
+      "format": "story",
+      "day": "2026-12-13",
+      "time": "09:00",
+      "photo": "1e-ymWJOfC_UBo3BuQXiGz75QMyS8IYSa",
+      "item": {
+        "name": "Tub Topper - Christmas - Santa on his Sleigh - Finished.png",
+        "title": "Tub Topper - Christmas - Santa on his Sleigh",
+        "product": "Personalised chocolate tub stickers (toppers)",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 3734873,
+        "md5": "ddb54cad43cadb0e7c9593abde18042d",
+        "added": "2026-11-14",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "2 reasons your Santa chocolate tub feels like a last-minute gift",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "2 reasons your Santa chocolate tub feels like a last-minute gift",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to hand-write labels on every chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop handing over a plain chocolate tub this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "3 chocolate tubs, 3 family members, zero hand-written labels",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you a chocolate tub can feel this personal",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "This Santa on his sleigh tub topper is a printed sticker for mums and families giving chocolate tubs as gifts. It turns a plain chocolate tub into a personal Christmas present with their name on top. It is also available in a 17.5 cm size for larger tubs.",
+        "ig_caption": "2 reasons your Santa chocolate tub feels like a last-minute gift\n\nThis Santa on his sleigh tub topper is a printed sticker for mums and families giving chocolate tubs as gifts. It turns a plain chocolate tub into a personal Christmas present with their name on top. It is also available in a 17.5 cm size for larger tubs.\n\nSave this so you have it in December.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Chocolate Tub Topper: Santa on His Sleigh Personalised Sticker",
+        "pin_description": "Personalised chocolate tub topper stickers turn a simple tub of chocolates into a thoughtful Christmas gift. Add their name to this Santa on his sleigh design. Also available in a 17.5 cm size for larger tubs. Dispatched within 24 hours at thepolarbearsgrotto.co.uk",
+        "story_line": "Turn a chocolate tub into something personal",
+        "tip": "Stick the label on before you tape the last fold, so it sits flat.",
+        "tiktok_caption": "2 reasons your Santa chocolate tub feels like a last-minute gift. Christmas Santa on his Sleigh tub topper, a personalised chocolate tub topper with their name and favourite thing on. Stick it on a tub and it's a personal gift in seconds. thepolarbearsgrotto.co.uk #personalisedgifts #chocolatetubtopper #giftideas #ukcraft",
+        "ask_line": "Save this so you have it in December",
+        "search_words": [
+          "tub topper",
+          "printed sticker",
+          "chocolate tubs"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: repeats 'topper'"
+        ]
+      },
+      "files": {
+        "image": "story-Sun.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-chocolate-tub-sticker-santa-on-his-sleigh"
+    }
+  ],
+  "held": [],
+  "notes": [],
+  "library_left": {
+    "videos": 0,
+    "photos": 6
+  },
+  "live": true,
+  "extra": false,
+  "swap": null
+}
