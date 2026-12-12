@@ -1,0 +1,286 @@
+{
+  "week_start": "2026-12-14",
+  "season": {
+    "name": "Christmas",
+    "date": "2026-12-25",
+    "products": [
+      "gift tags",
+      "chocolate tub toppers",
+      "baubles",
+      "prints",
+      "place mats"
+    ],
+    "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+  },
+  "posts": [
+    {
+      "id": "reel-Fri",
+      "format": "reel",
+      "day": "2026-12-18",
+      "time": "18:30",
+      "video": "1mADOMtVGOY-ggq_0XxeDN6UJdsOvr7pX",
+      "finished_photo": null,
+      "finished_video": "1WKtypPdSAX3d0-yko8inpf9_REIC8hnn",
+      "item": {
+        "name": "Colouring Book - Mental Health - Making.mp4",
+        "title": "Colouring Book - Mental Health",
+        "product": "Colouring books",
+        "kind": "video",
+        "mime": "video/mp4",
+        "size": 30298952,
+        "md5": "fc878620ccdb38a147e24b3418fc1433",
+        "added": "2026-12-12",
+        "excluded": false,
+        "ai_made": true,
+        "posting_note": "Orders placed now are posted from Monday 21 December, so it won't arrive before Christmas. Don't present it as a Christmas gift. Never mention the 16 December date."
+      },
+      "season": null,
+      "channels": [
+        "instagram",
+        "facebook",
+        "pinterest_video",
+        "tiktok"
+      ],
+      "text": {
+        "hook": "Nobody tells you 12 coloured pencils can help",
+        "hook_score": 91,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you 12 coloured pencils can help",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop scrolling past 8pm when you feel drained",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "One long day and 20 quiet pages to switch off",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to finish one page in one night",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Sometimes you just need to switch off from the world",
+            "score": 59,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          }
+        ],
+        "body": "This mental health colouring book is made for teenagers and grown-ups who need a quiet moment to switch off after a long day. It includes twenty black-and-white colouring pages with uplifting quotes, plus a set of twelve colouring pencils. The book offers calm creative me-time without any pressure to finish a page or stay inside the lines.",
+        "ig_caption": "Nobody tells you 12 coloured pencils can help\n\nThis mental health colouring book is made for teenagers and grown-ups who need a quiet moment to switch off after a long day. It includes twenty black-and-white colouring pages with uplifting quotes, plus a set of twelve colouring pencils. The book offers calm creative me-time without any pressure to finish a page or stay inside the lines.\n\nSend this to a friend who always puts everyone else first.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Mental health colouring book for teenagers and adults",
+        "pin_description": "Mental health colouring book for calm me-time. This mindfulness colouring book features uplifting quotes and relaxing colouring pages for teenagers and adults. It comes with 12 colouring pencils to help you unwind at thepolarbearsgrotto.co.uk",
+        "story_line": "Calm colouring pages for quiet me-time",
+        "tip": "Pair a colouring book with coloured pencils so someone can start relaxing right away.",
+        "tiktok_caption": "Nobody tells you 12 coloured pencils can help. This mental health colouring book is made for teenagers and grown-ups who need a calm break. thepolarbearsgrotto.co.uk #MentalHealthColouring #MindfulnessColouring #ColouringForAdults #SelfCareColouring",
+        "ask_line": "Send this to a friend who always puts everyone else first",
+        "search_words": [
+          "mental health colouring book",
+          "colouring pages",
+          "colouring pencils"
+        ],
+        "qc_score": 97,
+        "qc_parts": {
+          "hook": 27,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "video": "reel-Fri.mp4",
+        "cover": "reel-Fri-cover.jpg",
+        "cover_offset_ms": 16600,
+        "seconds": 20.4,
+        "tiktok_video": "tiktok-reel-Fri.mp4"
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/colouring-book-mental-health"
+    },
+    {
+      "id": "reel-Sun",
+      "format": "reel",
+      "day": "2026-12-20",
+      "time": "18:30",
+      "video": "1mWm_yzqBWd6-qVhlygHO0SZ5wfDeYUMa",
+      "finished_photo": null,
+      "finished_video": null,
+      "item": {
+        "name": "Colouring Book - Mental Health - Flicking with Pencils - Finished.mp4",
+        "title": "Colouring Book - Mental Health - with Pencils",
+        "product": "Colouring books",
+        "kind": "video",
+        "mime": "video/mp4",
+        "size": 23875834,
+        "md5": "166eaf57c27fb36ac8a1dec7af08f9ca",
+        "added": "2026-12-12",
+        "excluded": false,
+        "ai_made": true,
+        "posting_note": "Orders placed now are posted from Monday 21 December, so it won't arrive before Christmas. Don't present it as a Christmas gift. Never mention the 16 December date."
+      },
+      "season": null,
+      "channels": [
+        "instagram",
+        "facebook",
+        "pinterest_video",
+        "tiktok"
+      ],
+      "text": {
+        "hook": "Stop scrolling your screen after 5pm",
+        "hook_score": 91,
+        "hook_options": [
+          {
+            "hook": "Stop scrolling your screen after 5pm",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to finish one full page",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Switch off after 8 hours at a desk",
+            "score": 79,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you to put the phone down",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "20 pages for when you cannot switch off",
+            "score": 61,
+            "parts": {
+              "stakes": 0,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This mental health colouring book includes 20 calming pages and a set of 12 colouring pencils for quiet me-time. It is made for teenagers and grown-ups looking to switch off and relax. Each page features positive words and simple designs to help you unwind.",
+        "ig_caption": "Stop scrolling your screen after 5pm\n\nThis mental health colouring book includes 20 calming pages and a set of 12 colouring pencils for quiet me-time. It is made for teenagers and grown-ups looking to switch off and relax. Each page features positive words and simple designs to help you unwind.\n\nTell me below: which quote would you colour first?\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "comment",
+        "caption_source": "gemini",
+        "pin_title": "Mental Health Colouring Book for Adults and Teenagers",
+        "pin_description": "This mental health colouring book comes with 12 pencils. It makes a thoughtful colouring book for adults and teenagers who need screen-free relaxation and positive affirmations. A lovely choice for mindful colouring and wellbeing gifts. Find yours at thepolarbearsgrotto.co.uk",
+        "story_line": "Unwind with this calming colouring book",
+        "tip": "Pair a thoughtful book with colouring pencils so the recipient can start relaxing straight away.",
+        "tiktok_caption": "Stop scrolling your screen after 5pm. This mental health colouring book includes 20 calming pages with 12 pencils, made for teenagers and grown-ups to switch off. thepolarbearsgrotto.co.uk #mentalhealthcolouring #colouringbookforadults #mindfulcolouring #calmcolouring",
+        "ask_line": "Tell me below: which quote would you colour first?",
+        "search_words": [
+          "mental health colouring book",
+          "colouring pencils",
+          "colouring book"
+        ],
+        "qc_score": 97,
+        "qc_parts": {
+          "hook": 27,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "video": "reel-Sun.mp4",
+        "cover": "reel-Sun-cover.jpg",
+        "cover_offset_ms": 16600,
+        "seconds": 20.4,
+        "tiktok_video": "tiktok-reel-Sun.mp4"
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/colouring-book-mental-health"
+    }
+  ],
+  "held": [],
+  "notes": [
+    "Not enough unused videos for the Thu reel."
+  ],
+  "library_left": {
+    "videos": 0,
+    "photos": 0
+  },
+  "live": true,
+  "extra": true,
+  "swap": null
+}
