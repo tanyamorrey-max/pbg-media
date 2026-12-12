@@ -1,0 +1,1502 @@
+{
+  "week_start": "2026-12-14",
+  "season": {
+    "name": "Christmas",
+    "date": "2026-12-25",
+    "products": [
+      "gift tags",
+      "chocolate tub toppers",
+      "baubles",
+      "prints",
+      "place mats"
+    ],
+    "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+  },
+  "posts": [
+    {
+      "id": "lastorder-2-photo",
+      "format": "photo",
+      "day": "2026-12-14",
+      "time": "12:30",
+      "item": {
+        "title": "Three days left to order",
+        "name": "Three days left to order",
+        "product": "Notice"
+      },
+      "text": {
+        "hook": "Three days left to order",
+        "ig_caption": "Three days left to order for Christmas.\n\nOrder by Wednesday 16 December and it will be with you before the big day. UK only.\n\nSend this to whoever still has gifts to sort.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "story_line": "",
+        "pin_title": "Three days left to order",
+        "pin_description": "Three days left to order for Christmas.\n\nOrder by Wednesday 16 December and it will be with you before the big day. UK only.\n\nSend this to whoever still has gifts to sort.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "qc_score": 100,
+        "qc_notes": []
+      },
+      "files": {
+        "image": "lastorder-2-photo.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk"
+    },
+    {
+      "id": "lastorder-2-story",
+      "format": "story",
+      "day": "2026-12-14",
+      "time": "12:30",
+      "item": {
+        "title": "Three days left to order",
+        "name": "Three days left to order",
+        "product": "Notice"
+      },
+      "text": {
+        "hook": "Three days left to order",
+        "ig_caption": "Three days left to order for Christmas.\n\nOrder by Wednesday 16 December and it will be with you before the big day. UK only.\n\nSend this to whoever still has gifts to sort.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "story_line": "",
+        "pin_title": "Three days left to order",
+        "pin_description": "Three days left to order for Christmas.\n\nOrder by Wednesday 16 December and it will be with you before the big day. UK only.\n\nSend this to whoever still has gifts to sort.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "qc_score": 100,
+        "qc_notes": []
+      },
+      "files": {
+        "image": "lastorder-2-story.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk"
+    },
+    {
+      "id": "lastorder-3-photo",
+      "format": "photo",
+      "day": "2026-12-16",
+      "time": "12:30",
+      "item": {
+        "title": "Last day to order for Christmas",
+        "name": "Last day to order for Christmas",
+        "product": "Notice"
+      },
+      "text": {
+        "hook": "Last day to order for Christmas",
+        "ig_caption": "Today is the last day to order for Christmas.\n\nOrder today, Wednesday 16 December, for UK delivery before the big day.\n\nSend this to anyone who's left it late.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "story_line": "",
+        "pin_title": "Last day to order for Christmas",
+        "pin_description": "Today is the last day to order for Christmas.\n\nOrder today, Wednesday 16 December, for UK delivery before the big day.\n\nSend this to anyone who's left it late.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "qc_score": 100,
+        "qc_notes": []
+      },
+      "files": {
+        "image": "lastorder-3-photo.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk"
+    },
+    {
+      "id": "lastorder-3-story",
+      "format": "story",
+      "day": "2026-12-16",
+      "time": "12:30",
+      "item": {
+        "title": "Last day to order for Christmas",
+        "name": "Last day to order for Christmas",
+        "product": "Notice"
+      },
+      "text": {
+        "hook": "Last day to order for Christmas",
+        "ig_caption": "Today is the last day to order for Christmas.\n\nOrder today, Wednesday 16 December, for UK delivery before the big day.\n\nSend this to anyone who's left it late.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "story_line": "",
+        "pin_title": "Last day to order for Christmas",
+        "pin_description": "Today is the last day to order for Christmas.\n\nOrder today, Wednesday 16 December, for UK delivery before the big day.\n\nSend this to anyone who's left it late.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "qc_score": 100,
+        "qc_notes": []
+      },
+      "files": {
+        "image": "lastorder-3-story.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk"
+    },
+    {
+      "id": "iris-lastminute-photo",
+      "format": "photo",
+      "day": "2026-12-17",
+      "time": "12:30",
+      "item": {
+        "title": "Personalised iris art is emailed",
+        "name": "Personalised iris art is emailed",
+        "product": "Notice"
+      },
+      "text": {
+        "hook": "Personalised iris art is emailed",
+        "ig_caption": "Missed the Christmas post? Personalised iris art is emailed, so it doesn't need the post.\n\nA picture of the eye of someone who matters, with names or dates added if you like.\n\nSend this to anyone still stuck for a gift.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "story_line": "",
+        "pin_title": "Personalised iris art is emailed",
+        "pin_description": "Missed the Christmas post? Personalised iris art is emailed, so it doesn't need the post.\n\nA picture of the eye of someone who matters, with names or dates added if you like.\n\nSend this to anyone still stuck for a gift.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "qc_score": 100,
+        "qc_notes": []
+      },
+      "files": {
+        "image": "iris-lastminute-photo.png"
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/custom-iris-designs"
+    },
+    {
+      "id": "iris-lastminute-story",
+      "format": "story",
+      "day": "2026-12-17",
+      "time": "12:30",
+      "item": {
+        "title": "Personalised iris art is emailed",
+        "name": "Personalised iris art is emailed",
+        "product": "Notice"
+      },
+      "text": {
+        "hook": "Personalised iris art is emailed",
+        "ig_caption": "Missed the Christmas post? Personalised iris art is emailed, so it doesn't need the post.\n\nA picture of the eye of someone who matters, with names or dates added if you like.\n\nSend this to anyone still stuck for a gift.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "story_line": "",
+        "pin_title": "Personalised iris art is emailed",
+        "pin_description": "Missed the Christmas post? Personalised iris art is emailed, so it doesn't need the post.\n\nA picture of the eye of someone who matters, with names or dates added if you like.\n\nSend this to anyone still stuck for a gift.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "qc_score": 100,
+        "qc_notes": []
+      },
+      "files": {
+        "image": "iris-lastminute-story.png"
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/custom-iris-designs"
+    },
+    {
+      "id": "reel-Tue",
+      "format": "reel",
+      "day": "2026-12-15",
+      "time": "18:30",
+      "video": "1-g0fxCgxU56CY35FLN9VRcDcQS_RHzDF",
+      "finished_photo": null,
+      "finished_video": null,
+      "item": {
+        "name": "Gift Tag Stickers - Christmas - Birthday at Christmas - Making.mp4",
+        "title": "Gift Tag Stickers - Christmas - Birthday at Christmas",
+        "product": "Personalised gift tags",
+        "kind": "video",
+        "mime": "video/mp4",
+        "size": 8548601,
+        "md5": "d588a2e741a6049fe992f45ba4ba24fc",
+        "added": "2026-12-12",
+        "excluded": false,
+        "ai_made": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook",
+        "pinterest_video",
+        "tiktok"
+      ],
+      "text": {
+        "hook": "Stop handwriting 50 labels on Christmas Eve",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Stop handwriting 50 labels on Christmas Eve",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how long 20 gift tags take to write",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "30 presents, zero hand-written tags, one happy mum",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "You don't have to hand-write every label this Christmas",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how sore your hand gets on parcel 20",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "These personalised gift tag stickers are made for busy mums wrapping lots of presents for a Christmas birthday. Each sticker label features a favourite hobby or picture, so you simply peel and stick. These personalised gift tags turn every parcel into something special without handwriting.",
+        "ig_caption": "Stop handwriting 50 labels on Christmas Eve\n\nThese personalised gift tag stickers are made for busy mums wrapping lots of presents for a Christmas birthday. Each sticker label features a favourite hobby or picture, so you simply peel and stick. These personalised gift tags turn every parcel into something special without handwriting.\n\nSave this so you have it in December.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Gift Tag Stickers for a Christmas Birthday",
+        "pin_description": "Personalised gift tag stickers make wrapping quick. These birthday gift tags and sticker labels feature a favourite thing, so you just peel and stick on every parcel. Find Christmas present stickers at thepolarbearsgrotto.co.uk.",
+        "story_line": "Peel and stick personalised Christmas gift tags",
+        "tip": "Wrap birthday gifts in different paper from Christmas presents so they feel truly separate.",
+        "tiktok_caption": "Stop handwriting 50 labels on Christmas Eve. These peel and stick Christmas birthday gift tags are made for busy mums wrapping lots of presents. thepolarbearsgrotto.co.uk #ChristmasGiftTags #PersonalisedStickers #ChristmasBirthday #GiftTags",
+        "ask_line": "Save this so you have it in December",
+        "search_words": [
+          "gift tag stickers",
+          "sticker label",
+          "personalised gift tags"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "video": "reel-Tue.mp4",
+        "cover": "reel-Tue-cover.jpg",
+        "cover_offset_ms": 14200,
+        "seconds": 18.0,
+        "tiktok_video": "tiktok-reel-Tue.mp4"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/collections/personalised-christmas-sticker-gift-tags-2-inch-round"
+    },
+    {
+      "id": "carousel-Wed",
+      "format": "carousel",
+      "day": "2026-12-16",
+      "time": "18:30",
+      "photos": [
+        "1A4KXhzYsxdXdiOMxAWe1x_haOUO5eTes",
+        "1pe9JE0J9TmqUldNKP8s8VDSLGOdN5BAv"
+      ],
+      "item": {
+        "name": "Personalised Gift Tag Stickers - Babys First Christmas - Colour Trio - Finished.jpg",
+        "title": "Personalised Gift Tag Stickers - Babys First Christmas - Colour Trio",
+        "product": "Personalised gift tags",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 1417845,
+        "md5": "98b0c35479fcd12fa18d9402e5ceb1c1",
+        "added": "2026-11-28",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "You don't have to spend hours writing out 25 gift tags",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "You don't have to spend hours writing out 25 gift tags",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how long 20 gift tags take to write",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "30 presents, zero hand-written tags, one happy mum",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stop hand-writing gift tags at midnight on Christmas Eve",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "You don't have to hand-write every label this Christmas",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "These personalised gift tag stickers in a colour trio are made for busy mums wrapping lots of presents. Each printed label peels and sticks straight onto parcels with no hand-writing needed. They make lovely baby gift stickers to celebrate a first Christmas.",
+        "ig_caption": "You don't have to spend hours writing out 25 gift tags\n\nThese personalised gift tag stickers in a colour trio are made for busy mums wrapping lots of presents. Each printed label peels and sticks straight onto parcels with no hand-writing needed. They make lovely baby gift stickers to celebrate a first Christmas.\n\nSend this to the friend who still hand-writes every tag.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Baby First Christmas Gift Tag Stickers, Colour Trio",
+        "pin_description": "Baby first Christmas gift tag stickers make wrapping simple. These printed present labels and personalised stickers peel and stick in seconds with no hand-writing needed. Ideal for busy mums organising Christmas. thepolarbearsgrotto.co.uk",
+        "story_line": "Peel and stick baby first Christmas tags",
+        "tip": "Wrap presents by family member so you never mix up parcels before the big day.",
+        "tiktok_caption": "You don't have to spend hours writing out 25 gift tags. These peel and stick baby first Christmas gift tag stickers are made for busy mums wrapping lots of presents. thepolarbearsgrotto.co.uk #BabyFirstChristmas #GiftTagStickers #ChristmasWrapping #PersonalisedGiftTags",
+        "ask_line": "Send this to the friend who still hand-writes every tag",
+        "search_words": [
+          "gift tag stickers",
+          "printed label",
+          "baby gift stickers"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "slides": [
+          "carousel-Wed-1.png",
+          "carousel-Wed-2.png",
+          "carousel-Wed-3.png",
+          "carousel-Wed-4.png",
+          "carousel-Wed-5.png"
+        ]
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-christmas-gift-tag-stickers-babys-first-christmas"
+    },
+    {
+      "id": "photo-Mon",
+      "format": "photo",
+      "day": "2026-12-14",
+      "time": "18:30",
+      "photo": "1uuO4BlL268ywQV0U_SCExGHPm0XU5fWk",
+      "item": {
+        "name": "Colouring Book - Mental Health - Finished with Pencils.jpg",
+        "title": "Colouring Book - Mental Health - with Pencils",
+        "product": "Colouring books",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 1042723,
+        "md5": "140780aba1c3ce883c9d5640a98a7b6f",
+        "added": "2026-12-12",
+        "excluded": false,
+        "ai_made": true
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "One long day, 0 quiet moments, 12 colouring pencils ready",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "One long day, 0 quiet moments, 12 colouring pencils ready",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "20 pages for quiet me-time after a long tiring day",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how 12 pencils beat late night screen scrolling",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop ending busy days without 10 quiet minutes of colouring",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop staring at a phone screen after a long tiring day",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This mental health colouring book comes with 12 colouring pencils and 20 black-and-white pages filled with uplifting quotes. It is made for teenagers and grown-ups who need a calm break after a long day. You can enjoy relaxing colouring at your own pace.",
+        "ig_caption": "One long day, 0 quiet moments, 12 colouring pencils ready\n\nThis mental health colouring book comes with 12 colouring pencils and 20 black-and-white pages filled with uplifting quotes. It is made for teenagers and grown-ups who need a calm break after a long day. You can enjoy relaxing colouring at your own pace.\n\nTell me below: which quote would you colour first?\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "comment",
+        "caption_source": "gemini",
+        "pin_title": "Mental Health Colouring Book with Pencils for Adults and Teens",
+        "pin_description": "Mental health colouring book with 12 colouring pencils included. This colouring book for adults and teenagers features 20 relaxing colouring pages filled with uplifting quotes for calm downtime. thepolarbearsgrotto.co.uk",
+        "story_line": "Relaxing colouring book for teenagers and grown-ups",
+        "tip": "Pair a notebook or colouring book with pencils so your recipient can start creating right away.",
+        "tiktok_caption": "One long day, 0 quiet moments, 12 colouring pencils ready. This mental health colouring book includes twelve pencils and twenty uplifting pages made for teenagers and grown-ups to switch off after a long day. thepolarbearsgrotto.co.uk #MentalHealthColouring #AdultColouringBook #MindfulColouring #RelaxingColouring",
+        "ask_line": "Tell me below: which quote would you colour first?",
+        "search_words": [
+          "mental health colouring book",
+          "colouring pencils",
+          "relaxing colouring"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "photo-Mon.png"
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/colouring-book-mental-health"
+    },
+    {
+      "id": "photo-Thu",
+      "format": "photo",
+      "day": "2026-12-17",
+      "time": "18:30",
+      "photo": "1Age1nG4ixuK-abT1nzZVb3mlzb3o5-UR",
+      "item": {
+        "name": "Colouring Book - Mental Health - Finished.jpg",
+        "title": "Colouring Book - Mental Health",
+        "product": "Colouring books",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 1403656,
+        "md5": "caabe5a919276ff1eae71871743d6fed",
+        "added": "2026-12-12",
+        "excluded": false,
+        "ai_made": true,
+        "posting_note": "Orders placed now are posted from Monday 21 December, so it won't arrive before Christmas. Don't present it as a Christmas gift. Never mention the 16 December date."
+      },
+      "season": null,
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "20 pages of quiet time when your head is completely full",
+        "hook_score": 91,
+        "hook_options": [
+          {
+            "hook": "20 pages of quiet time when your head is completely full",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop staring at a screen after an exhausting 9-hour day",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how hard it is to put your phone down",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to finish every page to take a break",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how hard switching off your racing mind can feel",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "Our Mental Health colouring book is perfect for keeping little ones busy on rainy days, school holidays, travel or quiet time. Screen-free fun without needing anything fancy. Dispatched within 24 hours, UK only.",
+        "ig_caption": "20 pages of quiet time when your head is completely full\n\nOur Mental Health colouring book is perfect for keeping little ones busy on rainy days, school holidays, travel or quiet time. Screen-free fun without needing anything fancy. Dispatched within 24 hours, UK only.\n\nSave this for your next self-care evening.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "template",
+        "pin_title": "Mental health colouring book for teenagers and adults",
+        "pin_description": "Mental health colouring book for teenagers and grown-ups. Take a quiet break with uplifting quotes, self-care colouring pages and relaxing colouring pencils. Printed in the UK to help you switch off after a busy day. thepolarbearsgrotto.co.uk",
+        "story_line": "Switch off with 20 calming colouring pages",
+        "tip": "Pair a relaxing book with a favourite warm drink to give someone an evening of quiet time.",
+        "tiktok_caption": "20 pages of quiet time when your head is completely full. This mental health colouring book comes with 12 colouring pencils and is made for teenagers and grown-ups who need a quiet moment to switch off. thepolarbearsgrotto.co.uk #colouringbook #mindfulcolouring #mentalhealthcolouring #creativemindfulness",
+        "ask_line": "Save this for your next self-care evening",
+        "search_words": [
+          "mental health colouring book",
+          "colouring pages",
+          "colouring pencils"
+        ],
+        "qc_score": 87,
+        "qc_parts": {
+          "hook": 27,
+          "search_words": 10,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "few plain search words in caption"
+        ]
+      },
+      "files": {
+        "image": "photo-Thu.png"
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/colouring-book-mental-health"
+    },
+    {
+      "id": "pin-Mon",
+      "format": "pin",
+      "day": "2026-12-14",
+      "time": "20:00",
+      "photo": "17IAI6Jna_ZJp_086cnAxE_uTzzq9Hn-G",
+      "item": {
+        "name": "Christmas - Gift Tag Sticker - Teddy - Finished.png",
+        "title": "Christmas - Gift Tag Sticker - Teddy",
+        "product": "Personalised gift tags",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 541626,
+        "md5": "c33ec4918d054bfe9284fec2cfa22051",
+        "added": "2026-11-28",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "Nobody tells you how exhausting hand-writing 50 gift labels gets every December",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you how exhausting hand-writing 50 gift labels gets every December",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how long 20 gift tags take to write",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "30 presents, zero hand-written tags, one happy mum",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stop wasting wrapping evenings hand-writing paper tags that look completely generic",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop hand-writing gift tags at midnight on Christmas Eve",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "These personalised Christmas teddy gift tag stickers are made for busy mums wrapping lots of presents. Each printed sticker features an adorable teddy bear, so you simply peel and stick with no hand-writing needed. They make every wrapped gift look personal while keeping wrapping quick and simple.",
+        "ig_caption": "Nobody tells you how exhausting hand-writing 50 gift labels gets every December\n\nThese personalised Christmas teddy gift tag stickers are made for busy mums wrapping lots of presents. Each printed sticker features an adorable teddy bear, so you simply peel and stick with no hand-writing needed. They make every wrapped gift look personal while keeping wrapping quick and simple.\n\nSend this to the mum who does it all.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Christmas Gift Tag Stickers, Teddy Bear Present Labels",
+        "pin_description": "Personalised Christmas gift tag stickers featuring a cute teddy bear design make wrapping simple. These peel and stick Christmas gift labels save you from hand-writing tags on busy evenings. Dispatched within 24 hours for UK families at thepolarbearsgrotto.co.uk",
+        "story_line": "Peel and stick teddy Christmas gift tags",
+        "tip": "Group your wrapped gifts by person before sticking labels on to prevent mix-ups.",
+        "tiktok_caption": "Nobody tells you how exhausting hand-writing 50 gift labels gets every December. These peel and stick teddy Christmas gift tag stickers are made for busy mums wrapping lots of presents without hand-writing labels. thepolarbearsgrotto.co.uk #ChristmasGiftTags #PersonalisedGiftTags #GiftTagStickers #ChristmasWrapping",
+        "ask_line": "Send this to the mum who does it all",
+        "search_words": [
+          "gift tag stickers",
+          "printed sticker",
+          "peel and stick"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "pin-Mon.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-christmas-gift-tag-stickers-teddy"
+    },
+    {
+      "id": "story-Mon",
+      "format": "story",
+      "day": "2026-12-14",
+      "time": "09:00",
+      "photo": "17IAI6Jna_ZJp_086cnAxE_uTzzq9Hn-G",
+      "item": {
+        "name": "Christmas - Gift Tag Sticker - Teddy - Finished.png",
+        "title": "Christmas - Gift Tag Sticker - Teddy",
+        "product": "Personalised gift tags",
+        "kind": "photo",
+        "mime": "image/png",
+        "size": 541626,
+        "md5": "c33ec4918d054bfe9284fec2cfa22051",
+        "added": "2026-11-28",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "Nobody tells you how exhausting hand-writing 50 gift labels gets every December",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you how exhausting hand-writing 50 gift labels gets every December",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how long 20 gift tags take to write",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "30 presents, zero hand-written tags, one happy mum",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stop wasting wrapping evenings hand-writing paper tags that look completely generic",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop hand-writing gift tags at midnight on Christmas Eve",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          }
+        ],
+        "body": "These personalised Christmas teddy gift tag stickers are made for busy mums wrapping lots of presents. Each printed sticker features an adorable teddy bear, so you simply peel and stick with no hand-writing needed. They make every wrapped gift look personal while keeping wrapping quick and simple.",
+        "ig_caption": "Nobody tells you how exhausting hand-writing 50 gift labels gets every December\n\nThese personalised Christmas teddy gift tag stickers are made for busy mums wrapping lots of presents. Each printed sticker features an adorable teddy bear, so you simply peel and stick with no hand-writing needed. They make every wrapped gift look personal while keeping wrapping quick and simple.\n\nSend this to the mum who does it all.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Christmas Gift Tag Stickers, Teddy Bear Present Labels",
+        "pin_description": "Personalised Christmas gift tag stickers featuring a cute teddy bear design make wrapping simple. These peel and stick Christmas gift labels save you from hand-writing tags on busy evenings. Dispatched within 24 hours for UK families at thepolarbearsgrotto.co.uk",
+        "story_line": "Peel and stick teddy Christmas gift tags",
+        "tip": "Group your wrapped gifts by person before sticking labels on to prevent mix-ups.",
+        "tiktok_caption": "Nobody tells you how exhausting hand-writing 50 gift labels gets every December. These peel and stick teddy Christmas gift tag stickers are made for busy mums wrapping lots of presents without hand-writing labels. thepolarbearsgrotto.co.uk #ChristmasGiftTags #PersonalisedGiftTags #GiftTagStickers #ChristmasWrapping",
+        "ask_line": "Send this to the mum who does it all",
+        "search_words": [
+          "gift tag stickers",
+          "printed sticker",
+          "peel and stick"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "story-Mon.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/personalised-christmas-gift-tag-stickers-teddy"
+    },
+    {
+      "id": "pin-Tue",
+      "format": "pin",
+      "day": "2026-12-15",
+      "time": "20:00",
+      "photo": "1-Z7ilFX3VmaYF2MGfAO-ZGb1WTOtJZxr",
+      "item": {
+        "name": "Print - Tiles - finished.jpg",
+        "title": "Print - Tiles",
+        "product": "Personalised prints",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 73762,
+        "md5": "46e76549e78936d7832eb0ed919fa748",
+        "added": "2026-12-05",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "Stop buying one generic present that could be for literally anyone",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Stop buying one generic present that could be for literally anyone",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you the most personal gift can be a print",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Giving one generic gift feels flat when you wanted something personal",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nothing feels worse than handing over one completely generic Christmas present",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how disappointing a generic shop print feels to give",
+            "score": 83,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This personalised print is made for people looking for a personal gift this Christmas. The tiles design is printed with care so your present means something special. It is dispatched within 24 hours.",
+        "ig_caption": "Stop buying one generic present that could be for literally anyone\n\nThis personalised print is made for people looking for a personal gift this Christmas. The tiles design is printed with care so your present means something special. It is dispatched within 24 hours.\n\nSend this to the friend who's impossible to buy for.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Personalised print tiles for Christmas gifts",
+        "pin_description": "Personalised print gifts make Christmas special. If you want a unique wall print or a personal gift for someone special, our printed tiles design is a lovely choice. Dispatched within 24 hours across the UK from thepolarbearsgrotto.co.uk",
+        "story_line": "A personal print that means something special",
+        "tip": "Frame a personal print early so it is ready to wrap before Christmas.",
+        "tiktok_caption": "Stop buying one generic present that could be for literally anyone. This tiles personalised print is made for people looking for a personal gift to give this Christmas. thepolarbearsgrotto.co.uk #PersonalisedPrint #PersonalGiftIdeas #ChristmasPrint #GiftIdeasUK",
+        "ask_line": "Send this to the friend who's impossible to buy for",
+        "search_words": [
+          "personalised print",
+          "personal gift",
+          "print"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "pin-Tue.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk"
+    },
+    {
+      "id": "story-Tue",
+      "format": "story",
+      "day": "2026-12-15",
+      "time": "09:00",
+      "photo": "1-Z7ilFX3VmaYF2MGfAO-ZGb1WTOtJZxr",
+      "item": {
+        "name": "Print - Tiles - finished.jpg",
+        "title": "Print - Tiles",
+        "product": "Personalised prints",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 73762,
+        "md5": "46e76549e78936d7832eb0ed919fa748",
+        "added": "2026-12-05",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "Stop buying one generic present that could be for literally anyone",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Stop buying one generic present that could be for literally anyone",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you the most personal gift can be a print",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Giving one generic gift feels flat when you wanted something personal",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nothing feels worse than handing over one completely generic Christmas present",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how disappointing a generic shop print feels to give",
+            "score": 83,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This personalised print is made for people looking for a personal gift this Christmas. The tiles design is printed with care so your present means something special. It is dispatched within 24 hours.",
+        "ig_caption": "Stop buying one generic present that could be for literally anyone\n\nThis personalised print is made for people looking for a personal gift this Christmas. The tiles design is printed with care so your present means something special. It is dispatched within 24 hours.\n\nSend this to the friend who's impossible to buy for.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Personalised print tiles for Christmas gifts",
+        "pin_description": "Personalised print gifts make Christmas special. If you want a unique wall print or a personal gift for someone special, our printed tiles design is a lovely choice. Dispatched within 24 hours across the UK from thepolarbearsgrotto.co.uk",
+        "story_line": "A personal print that means something special",
+        "tip": "Frame a personal print early so it is ready to wrap before Christmas.",
+        "tiktok_caption": "Stop buying one generic present that could be for literally anyone. This tiles personalised print is made for people looking for a personal gift to give this Christmas. thepolarbearsgrotto.co.uk #PersonalisedPrint #PersonalGiftIdeas #ChristmasPrint #GiftIdeasUK",
+        "ask_line": "Send this to the friend who's impossible to buy for",
+        "search_words": [
+          "personalised print",
+          "personal gift",
+          "print"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "story-Tue.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk"
+    },
+    {
+      "id": "pin-Wed",
+      "format": "pin",
+      "day": "2026-12-16",
+      "time": "20:00",
+      "photo": "15MZl14rImKtytpl6ITOPojkEESs0LWso",
+      "item": {
+        "name": "Print - Christmas - tiles - finished.jpg",
+        "title": "Print - Christmas - tiles",
+        "product": "Personalised prints",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 77378,
+        "md5": "18ec83c111b4aa2ce6beb309293483d0",
+        "added": "2026-12-05",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "Nobody tells you generic Christmas gifts end up hidden in a cupboard",
+        "hook_score": 80,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you the most personal gift can be a print",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you generic Christmas gifts end up hidden in a cupboard",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop giving gifts that look the same as everyone else's",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stop buying generic shop mugs that could belong to anyone",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to guess. Put their favourite thing on it",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          }
+        ],
+        "body": "This personalised Christmas print features festive tiles personalised for the person receiving it. It is made for people looking for a personal gift that avoids generic presents. Each wall print is printed to order so it feels truly thoughtful.",
+        "ig_caption": "Nobody tells you generic Christmas gifts end up hidden in a cupboard\n\nThis personalised Christmas print features festive tiles personalised for the person receiving it. It is made for people looking for a personal gift that avoids generic presents. Each wall print is printed to order so it feels truly thoughtful.\n\nSend this to the friend who's impossible to buy for.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Christmas print with festive tiles for a personal gift",
+        "pin_description": "Our personalised Christmas print makes a thoughtful personal gift for family and friends. This festive tiles print turns names into unique wall art so your present never feels generic. Order online at thepolarbearsgrotto.co.uk",
+        "story_line": "A personalised Christmas print made for them",
+        "tip": "Frame a meaningful print before wrapping it so it is ready to hang straight away.",
+        "tiktok_caption": "Nobody tells you generic Christmas gifts end up hidden in a cupboard. This personalised Christmas tiles print is a festive keepsake for people looking for a personal gift. thepolarbearsgrotto.co.uk #PersonalisedPrint #ChristmasPrint #PersonalisedGift #ChristmasGiftIdeas",
+        "ask_line": "Send this to the friend who's impossible to buy for",
+        "search_words": [
+          "personalised Christmas print",
+          "personal gift",
+          "wall print"
+        ],
+        "qc_score": 94,
+        "qc_parts": {
+          "hook": 24,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "pin-Wed.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk"
+    },
+    {
+      "id": "story-Wed",
+      "format": "story",
+      "day": "2026-12-16",
+      "time": "09:00",
+      "photo": "15MZl14rImKtytpl6ITOPojkEESs0LWso",
+      "item": {
+        "name": "Print - Christmas - tiles - finished.jpg",
+        "title": "Print - Christmas - tiles",
+        "product": "Personalised prints",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 77378,
+        "md5": "18ec83c111b4aa2ce6beb309293483d0",
+        "added": "2026-12-05",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "Nobody tells you generic Christmas gifts end up hidden in a cupboard",
+        "hook_score": 80,
+        "hook_options": [
+          {
+            "hook": "Nobody tells you the most personal gift can be a print",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you generic Christmas gifts end up hidden in a cupboard",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop giving gifts that look the same as everyone else's",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stop buying generic shop mugs that could belong to anyone",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to guess. Put their favourite thing on it",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          }
+        ],
+        "body": "This personalised Christmas print features festive tiles personalised for the person receiving it. It is made for people looking for a personal gift that avoids generic presents. Each wall print is printed to order so it feels truly thoughtful.",
+        "ig_caption": "Nobody tells you generic Christmas gifts end up hidden in a cupboard\n\nThis personalised Christmas print features festive tiles personalised for the person receiving it. It is made for people looking for a personal gift that avoids generic presents. Each wall print is printed to order so it feels truly thoughtful.\n\nSend this to the friend who's impossible to buy for.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Personalised Christmas print with festive tiles for a personal gift",
+        "pin_description": "Our personalised Christmas print makes a thoughtful personal gift for family and friends. This festive tiles print turns names into unique wall art so your present never feels generic. Order online at thepolarbearsgrotto.co.uk",
+        "story_line": "A personalised Christmas print made for them",
+        "tip": "Frame a meaningful print before wrapping it so it is ready to hang straight away.",
+        "tiktok_caption": "Nobody tells you generic Christmas gifts end up hidden in a cupboard. This personalised Christmas tiles print is a festive keepsake for people looking for a personal gift. thepolarbearsgrotto.co.uk #PersonalisedPrint #ChristmasPrint #PersonalisedGift #ChristmasGiftIdeas",
+        "ask_line": "Send this to the friend who's impossible to buy for",
+        "search_words": [
+          "personalised Christmas print",
+          "personal gift",
+          "wall print"
+        ],
+        "qc_score": 94,
+        "qc_parts": {
+          "hook": 24,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "story-Wed.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk"
+    }
+  ],
+  "held": [],
+  "notes": [
+    "Not enough unused videos for the Fri reel.",
+    "Not enough unused videos for the Sun reel.",
+    "Not enough unused videos for the Thu reel.",
+    "Ran out of unused photos from Thu: pins and Stories skipped.",
+    "After the Christmas last order date: left out photo-Sat (posted items that can't arrive before Christmas, or while the owner is away)."
+  ],
+  "library_left": {
+    "videos": 0,
+    "photos": 0
+  },
+  "live": true,
+  "extra": false,
+  "swap": null
+}
