@@ -1,0 +1,420 @@
+{
+  "week_start": "2026-12-14",
+  "season": {
+    "name": "Christmas",
+    "date": "2026-12-25",
+    "products": [
+      "gift tags",
+      "chocolate tub toppers",
+      "baubles",
+      "prints",
+      "place mats"
+    ],
+    "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+  },
+  "posts": [
+    {
+      "id": "story-Fri",
+      "format": "story",
+      "day": "2026-12-18",
+      "time": "09:00",
+      "photo": "1XI55yMG9W1Yz0JavL8GZD_CbJPQlM7MM",
+      "item": {
+        "name": "Digital Tub Topper - Christmas - Movie Night Treats - Finished.jpg",
+        "title": "Digital Tub Topper - Christmas - Movie Night Treats",
+        "product": "Christmas movie night tub sticker (digital PDF)",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 401208,
+        "md5": "5890bcebc2df1b2a48078ee211622dd8",
+        "added": "2026-12-13",
+        "excluded": false,
+        "ai_made": false,
+        "posting_note": "This is an instant digital download to print at home, so it's still in time for Christmas, even after the last posting dates. Never mention the 16 December last order date."
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "You don't have to settle for plain chocolate tubs this Christmas",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "You don't have to settle for plain chocolate tubs this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Turn a plain chocolate tub into Christmas magic with one 20cm print",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you a plain tub can look this festive",
+            "score": 83,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how easy last-minute Christmas movie night treats can be",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop stressing about last-minute snacks for your Christmas movie night",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This digital download is a 20 cm PDF design made for chocolate tubs, ready to print at home and cut out with scissors. It is for families planning a cosy Christmas movie night and anyone who has missed the last posting dates. You can add your own text to the sheet and stick it straight onto your treat tub.",
+        "ig_caption": "You don't have to settle for plain chocolate tubs this Christmas\n\nThis digital download is a 20 cm PDF design made for chocolate tubs, ready to print at home and cut out with scissors. It is for families planning a cosy Christmas movie night and anyone who has missed the last posting dates. You can add your own text to the sheet and stick it straight onto your treat tub.\n\nSave this for your Christmas movie night.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Christmas Movie Night Tub Sticker PDF Download",
+        "pin_description": "Christmas movie night tub sticker PDF download to print at home. This sweet tub topper is ideal for cosy family movie nights, festive treats, and last-minute Christmas plans. Just print, cut out and stick on. thepolarbearsgrotto.co.uk",
+        "story_line": "Print-at-home Christmas movie night tub toppers",
+        "tip": "Use a simple glue stick to stick printed paper neatly onto any plastic tub.",
+        "tiktok_caption": "You don't have to settle for plain chocolate tubs this Christmas. This Christmas movie night tub sticker is a digital PDF download to print at home for families planning a cosy festive film evening. thepolarbearsgrotto.co.uk #ChristmasMovieNight #PrintableChristmas #TubTopper #MovieNightTreats",
+        "ask_line": "Save this for your Christmas movie night",
+        "search_words": [
+          "digital download",
+          "print at home",
+          "movie night"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "story-Fri.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/christmas-movie-night-treats-chocolate-tub-sticker-digital-pdf"
+    },
+    {
+      "id": "pin-Fri",
+      "format": "pin",
+      "day": "2026-12-18",
+      "time": "20:00",
+      "photo": "1XI55yMG9W1Yz0JavL8GZD_CbJPQlM7MM",
+      "item": {
+        "name": "Digital Tub Topper - Christmas - Movie Night Treats - Finished.jpg",
+        "title": "Digital Tub Topper - Christmas - Movie Night Treats",
+        "product": "Christmas movie night tub sticker (digital PDF)",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 401208,
+        "md5": "5890bcebc2df1b2a48078ee211622dd8",
+        "added": "2026-12-13",
+        "excluded": false,
+        "ai_made": false,
+        "posting_note": "This is an instant digital download to print at home, so it's still in time for Christmas, even after the last posting dates. Never mention the 16 December last order date."
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "You don't have to settle for plain chocolate tubs this Christmas",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "You don't have to settle for plain chocolate tubs this Christmas",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Turn a plain chocolate tub into Christmas magic with one 20cm print",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you a plain tub can look this festive",
+            "score": 83,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how easy last-minute Christmas movie night treats can be",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop stressing about last-minute snacks for your Christmas movie night",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This digital download is a 20 cm PDF design made for chocolate tubs, ready to print at home and cut out with scissors. It is for families planning a cosy Christmas movie night and anyone who has missed the last posting dates. You can add your own text to the sheet and stick it straight onto your treat tub.",
+        "ig_caption": "You don't have to settle for plain chocolate tubs this Christmas\n\nThis digital download is a 20 cm PDF design made for chocolate tubs, ready to print at home and cut out with scissors. It is for families planning a cosy Christmas movie night and anyone who has missed the last posting dates. You can add your own text to the sheet and stick it straight onto your treat tub.\n\nSave this for your Christmas movie night.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Christmas Movie Night Tub Sticker PDF Download",
+        "pin_description": "Christmas movie night tub sticker PDF download to print at home. This sweet tub topper is ideal for cosy family movie nights, festive treats, and last-minute Christmas plans. Just print, cut out and stick on. thepolarbearsgrotto.co.uk",
+        "story_line": "Print-at-home Christmas movie night tub toppers",
+        "tip": "Use a simple glue stick to stick printed paper neatly onto any plastic tub.",
+        "tiktok_caption": "You don't have to settle for plain chocolate tubs this Christmas. This Christmas movie night tub sticker is a digital PDF download to print at home for families planning a cosy festive film evening. thepolarbearsgrotto.co.uk #ChristmasMovieNight #PrintableChristmas #TubTopper #MovieNightTreats",
+        "ask_line": "Save this for your Christmas movie night",
+        "search_words": [
+          "digital download",
+          "print at home",
+          "movie night"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "pin-Fri.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/christmas-movie-night-treats-chocolate-tub-sticker-digital-pdf"
+    },
+    {
+      "id": "photo-Sat",
+      "format": "photo",
+      "day": "2026-12-19",
+      "time": "18:30",
+      "photo": "1XI55yMG9W1Yz0JavL8GZD_CbJPQlM7MM",
+      "item": {
+        "name": "Digital Tub Topper - Christmas - Movie Night Treats - Finished.jpg",
+        "title": "Digital Tub Topper - Christmas - Movie Night Treats",
+        "product": "Christmas movie night tub sticker (digital PDF)",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 401208,
+        "md5": "5890bcebc2df1b2a48078ee211622dd8",
+        "added": "2026-12-13",
+        "excluded": false,
+        "ai_made": false,
+        "posting_note": "This is an instant digital download to print at home, so it's still in time for Christmas, even after the last posting dates. Never mention the 16 December last order date."
+      },
+      "season": {
+        "name": "Christmas",
+        "date": "2026-12-25",
+        "products": [
+          "gift tags",
+          "chocolate tub toppers",
+          "baubles",
+          "prints",
+          "place mats"
+        ],
+        "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+      },
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "One plain chocolate tub plus scissors saves family Christmas film night",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "One plain chocolate tub plus scissors saves family Christmas film night",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how plain a supermarket chocolate tub looks on screen",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to settle for a bare sweet tub tonight",
+            "score": 83,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you a plain tub can look this festive",
+            "score": 83,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Stop panicking about missed posting cutoffs for your Christmas movie night treats",
+            "score": 80,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This digital download is a Christmas movie night treats PDF you can print at home and glue onto a chocolate tub. It is made for families planning a cosy Christmas movie night and anyone who has missed the last posting dates. You can add your own words to make an ordinary sweet box feel special.",
+        "ig_caption": "One plain chocolate tub plus scissors saves family Christmas film night\n\nThis digital download is a Christmas movie night treats PDF you can print at home and glue onto a chocolate tub. It is made for families planning a cosy Christmas movie night and anyone who has missed the last posting dates. You can add your own words to make an ordinary sweet box feel special.\n\nSave this for your Christmas movie night.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Movie night treats tub download | Christmas printable PDF topper",
+        "pin_description": "Christmas movie night treats tub download to print at home today. This printable PDF topper turns a Christmas chocolate tub into a cosy family treat, even if you are out of time before Christmas. Visit thepolarbearsgrotto.co.uk",
+        "story_line": "Instant printable Christmas movie night treat topper",
+        "tip": "Use double-sided tape or a glue stick to attach paper smoothly around round plastic tubs.",
+        "tiktok_caption": "One plain chocolate tub plus scissors saves family Christmas film night. This Christmas movie night treat tub PDF is an instant download to print at home for families planning a cosy evening together after the posting dates have passed. thepolarbearsgrotto.co.uk #ChristmasMovieNight #MovieNightTreats #PrintableChristmas #TreatTub",
+        "ask_line": "Save this for your Christmas movie night",
+        "search_words": [
+          "digital download",
+          "movie night",
+          "print at home"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "photo-Sat.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/christmas-movie-night-treats-chocolate-tub-sticker-digital-pdf"
+    }
+  ],
+  "held": [],
+  "notes": [],
+  "library_left": {
+    "videos": 0,
+    "photos": 0
+  },
+  "live": true,
+  "extra": true,
+  "swap": "Christmas movie night tub sticker (digital PDF)"
+}
