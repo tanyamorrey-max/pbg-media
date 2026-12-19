@@ -1,0 +1,289 @@
+{
+  "week_start": "2026-12-21",
+  "season": {
+    "name": "Christmas",
+    "date": "2026-12-25",
+    "products": [
+      "gift tags",
+      "chocolate tub toppers",
+      "baubles",
+      "prints",
+      "place mats"
+    ],
+    "angle": "personal gifts without hand-writing labels; order in time (dispatched within 24 hours)"
+  },
+  "posts": [
+    {
+      "id": "carousel-Wed",
+      "format": "carousel",
+      "day": "2026-12-23",
+      "time": "18:30",
+      "photos": [
+        "1dhyLg5xW4qe_vH-ktgihjJIxi-AsxFPK",
+        "1D8_RMTFWVHHNGof9u85xTOVK9Et55mDy"
+      ],
+      "item": {
+        "name": "Colouring Book - Back to the 90s - Finished.jpg",
+        "title": "Colouring Book - Back to the 90s",
+        "product": "Colouring books",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 1121396,
+        "md5": "dddcb52e7046362ecc8c762f4a6982c9",
+        "added": "2026-11-15",
+        "excluded": false,
+        "ai_made": true,
+        "missing": false,
+        "posting_note": "The Christmas last order date has passed. Don't suggest this as a Christmas gift or say it will arrive before Christmas. Never mention the 16 December date."
+      },
+      "season": null,
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "Stop scrolling past 9 pm when your brain is tired from work",
+        "hook_score": 91,
+        "hook_options": [
+          {
+            "hook": "Stop scrolling past 9 pm when your brain is tired from work",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Spending 4 hours watching television will not give your brain a rest",
+            "score": 79,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you that staring at a laptop all evening ruins sleep",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Rainy day, bored kids, no screens? Try this",
+            "score": 68,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "One exhausting shift, 0 energy left, and no good way to relax",
+            "score": 61,
+            "parts": {
+              "stakes": 0,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This 90s colouring book features 20 retro pages printed on thick paper to help you colour and unwind after a long day. It is made for grown-ups who remember the 90s, but it is safe for children too. You can grab your favourite pens to colour cassette tapes and roller skates.",
+        "ig_caption": "Stop scrolling past 9 pm when your brain is tired from work\n\nThis 90s colouring book features 20 retro pages printed on thick paper to help you colour and unwind after a long day. It is made for grown-ups who remember the 90s, but it is safe for children too. You can grab your favourite pens to colour cassette tapes and roller skates.\n\nSend this to a parent with a long car journey coming up.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "90s colouring book for adults: Back to the 90s retro nostalgic pages",
+        "pin_description": "This 90s colouring book brings back retro nostalgia with cassette tapes, roller skates, and fun memories. Enjoy retro colouring pages made for adults to switch off and relax. Safe for children too. Find nostalgic colouring books and fun gifts at thepolarbearsgrotto.co.uk",
+        "story_line": "Unwind with retro 90s colouring pages",
+        "tip": "Pair a new colouring book with a fresh pack of pencils for a simple evening treat.",
+        "tiktok_caption": "Stop scrolling past 9 pm when your brain is tired from work. This Back to the 90s colouring book is filled with 20 pages of retro nostalgia for grown-ups who want to switch off after a long day. thepolarbearsgrotto.co.uk #90scolouring #adultcolouring #retrocolouring #colouringbook",
+        "ask_line": "Send this to a parent with a long car journey coming up",
+        "search_words": [
+          "90s colouring book",
+          "colouring book",
+          "colour"
+        ],
+        "qc_score": 92,
+        "qc_parts": {
+          "hook": 27,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 10,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": [
+          "wording: journey"
+        ]
+      },
+      "files": {
+        "slides": [
+          "carousel-Wed-1.png",
+          "carousel-Wed-2.png",
+          "carousel-Wed-3.png",
+          "carousel-Wed-4.png",
+          "carousel-Wed-5.png"
+        ]
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/colouring-book-back-to-the-90s"
+    },
+    {
+      "id": "photo-Mon",
+      "format": "photo",
+      "day": "2026-12-21",
+      "time": "18:30",
+      "photo": "1MvC-gw9p7I8PQBqh2xbFLOgZpBpPTA9C",
+      "item": {
+        "name": "Colouring Book - Things British Mums Say - Finished.jpg",
+        "title": "Colouring Book - Things British Mums Say",
+        "product": "Colouring books",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 1460917,
+        "md5": "46d8620bdafc9f01c39c5880b4b6fe4f",
+        "added": "2026-12-13",
+        "excluded": false,
+        "ai_made": true,
+        "missing": false,
+        "posting_note": "The Christmas last order date has passed. Don't suggest this as a Christmas gift or say it will arrive before Christmas. Never mention the 16 December date."
+      },
+      "season": null,
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "Stop heating the whole street and sit down with colouring pencils",
+        "hook_score": 92,
+        "hook_options": [
+          {
+            "hook": "Stop heating the whole street and sit down with colouring pencils",
+            "score": 92,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how tiring repeating shut that door 20 times gets",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "One long day, 2 cold cups of tea, zero downtime",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "For the mum who repeats herself 400 times a day",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "template"
+          },
+          {
+            "hook": "After repeating yourself 400 times today, you need the kettle on",
+            "score": 79,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This British mums say colouring book features 22 pages of classic phrases and comes with 12 colouring pencils. It is made for grown-ups and mums who need a laugh and a simple way to switch off after a busy day. It also makes a fun Mother's Day treat for your own mum.",
+        "ig_caption": "Stop heating the whole street and sit down with colouring pencils\n\nThis British mums say colouring book features 22 pages of classic phrases and comes with 12 colouring pencils. It is made for grown-ups and mums who need a laugh and a simple way to switch off after a busy day. It also makes a fun Mother's Day treat for your own mum.\n\nTell me in the comments: who would you give this to?\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "comment",
+        "caption_source": "gemini",
+        "pin_title": "British Mums Say Colouring Book with Pencils for Grown-Ups",
+        "pin_description": "Things British mums say colouring book is great fun. This adult colouring book includes 12 colouring pencils and funny phrases for mums who want to switch off. A cheerful gift for mum or Mother's Day downtime. Find yours at thepolarbearsgrotto.co.uk",
+        "story_line": "Pop the kettle on and colour tonight",
+        "tip": "Pair a funny book with a favourite hot drink for an easy, relaxing evening at home.",
+        "tiktok_caption": "Stop heating the whole street and sit down with colouring pencils. This funny colouring book features classic British mum sayings and is made for grown-ups who need a proper laugh to switch off. thepolarbearsgrotto.co.uk #britishmums #adultcolouring #colouringbook #mothersdaygift",
+        "ask_line": "Tell me in the comments: who would you give this to?",
+        "search_words": [
+          "colouring book",
+          "colouring pencils",
+          "British mums say colouring book"
+        ],
+        "qc_score": 98,
+        "qc_parts": {
+          "hook": 28,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "photo-Mon.png"
+      },
+      "ai_label": true,
+      "link": "https://thepolarbearsgrotto.co.uk/products/colouring-book-things-british-mums-say"
+    }
+  ],
+  "held": [],
+  "notes": [
+    "Not enough unused videos for the Tue reel.",
+    "Not enough unused videos for the Fri reel.",
+    "Not enough unused videos for the Sun reel.",
+    "Not enough unused videos for the Thu reel.",
+    "No unused photo for Thu's Instagram photo post.",
+    "No unused photo for Sat's Instagram photo post.",
+    "Ran out of unused photos from Mon: pins and Stories skipped."
+  ],
+  "library_left": {
+    "videos": 0,
+    "photos": 0
+  },
+  "live": true,
+  "extra": false,
+  "swap": null
+}
