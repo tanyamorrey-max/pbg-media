@@ -11,28 +11,26 @@
     "angle": "a fresh start for the new year",
     "_note": "Owner, 1 Dec 2026: fresh start angle for New Year (not a New Year's Eve party angle). Notebook sets are on order; don't post them until they are in the shop, in brand.json with facts from the owner, and their media is in the Drive folder. 'date' is the END of the fresh start run, not New Year's Day: Christmas is listed first so it wins until 26 Dec, then this runs from the week of 28 Dec to mid-January, and Valentine's (listed after) takes over from the week of 18 Jan."
   },
-  "posts": [],
-  "held": [
+  "posts": [
     {
       "id": "reel-Fri",
       "format": "reel",
       "day": "2027-01-01",
       "time": "18:30",
-      "video": "1IKPsdyIrEsyAAC2-Gvhcu0QamC_u_ZON",
-      "finished_photo": "1ljDor6u8I07nrdwpKBBFmAS06hni2NY6",
+      "video": "1prXKRUlwfIk1vE3USFzAmYX8qGwPRMkj",
+      "finished_photo": null,
       "finished_video": null,
       "item": {
-        "name": "Notebook - New Year - Fresh Start - Making.mp4",
+        "name": "Notebook - New Year - Fresh Start - Making 2.mp4",
         "title": "Notebook - New Year - Fresh Start",
         "product": "Notebook and pen sets",
         "kind": "video",
         "mime": "video/mp4",
-        "size": 12588321,
-        "md5": "207f726f196c7caaddbd559a8a177711",
+        "size": 9637526,
+        "md5": "75264e57d2d3cf5b1c63dc8e2590c4e1",
         "added": "2026-12-30",
         "excluded": false,
-        "ai_made": false,
-        "missing": false
+        "ai_made": false
       },
       "season": {
         "name": "New Year fresh start",
@@ -51,47 +49,109 @@
         "pinterest_video",
         "tiktok"
       ],
-      "reason": "no hook scored 75 or more",
-      "hooks": [
-        {
-          "hook": "Nobody tells you a new pen helps reset your focus",
-          "score": 71,
-          "parts": {
-            "stakes": 30,
-            "specific_detail": 0,
-            "curiosity": 20,
-            "short_and_clear": 15,
-            "fits_buyer": 6
+      "text": {
+        "hook": "120 fresh pages and one lemon pen for your fresh start",
+        "hook_score": 91,
+        "hook_options": [
+          {
+            "hook": "120 fresh pages and one lemon pen for your fresh start",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
           },
-          "source": "gemini"
+          {
+            "hook": "Starting a new job without one good notebook is tough",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you a new pen helps clear your head",
+            "score": 83,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop letting new year goals fade without a notebook",
+            "score": 83,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to reset your life without a pen",
+            "score": 83,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "The My Fresh Start notebook and pen set features a cheerful lemon print with 120 lined pages. It is made for teenagers and grown-ups starting a new year, a new job or a fresh chapter. You can write your daily goals or give it as a bright gift for \u00a34.99.",
+        "ig_caption": "120 fresh pages and one lemon pen for your fresh start\n\nThe My Fresh Start notebook and pen set features a cheerful lemon print with 120 lined pages. It is made for teenagers and grown-ups starting a new year, a new job or a fresh chapter. You can write your daily goals or give it as a bright gift for \u00a34.99.\n\nSend this to the friend who loves anything lemony.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "send",
+        "caption_source": "gemini",
+        "pin_title": "Fresh start notebook and pen set for new year goals",
+        "pin_description": "This fresh start notebook and pen set brings a cheerful boost to your desk. Enjoy a 120 page lined notebook with a matching lemon print pen. It makes a lovely new year gift for anyone starting a fresh chapter. Find it at thepolarbearsgrotto.co.uk.",
+        "story_line": "A fresh start for the new year",
+        "tip": "Pair a new notebook with a matching pen so the recipient can start writing straight away.",
+        "tiktok_caption": "120 fresh pages and one lemon pen for your fresh start. This citrus notebook and pen set is a cheerful treat for teenagers and grown-ups starting a new year, job or home. thepolarbearsgrotto.co.uk #NotebookSet #FreshStart #StationeryLover #NewYearGoals",
+        "ask_line": "Send this to the friend who loves anything lemony",
+        "search_words": [
+          "notebook and pen set",
+          "fresh start",
+          "write"
+        ],
+        "qc_score": 97,
+        "qc_parts": {
+          "hook": 27,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
         },
-        {
-          "hook": "Stop facing a new job without a fresh notebook",
-          "score": 71,
-          "parts": {
-            "stakes": 30,
-            "specific_detail": 0,
-            "curiosity": 20,
-            "short_and_clear": 15,
-            "fits_buyer": 6
-          },
-          "source": "gemini"
-        },
-        {
-          "hook": "5 minutes with a lemon notebook resets your day",
-          "score": 61,
-          "parts": {
-            "stakes": 0,
-            "specific_detail": 20,
-            "curiosity": 20,
-            "short_and_clear": 15,
-            "fits_buyer": 6
-          },
-          "source": "gemini"
-        }
-      ]
+        "qc_notes": []
+      },
+      "files": {
+        "video": "reel-Fri.mp4",
+        "cover": "reel-Fri-cover.jpg",
+        "cover_offset_ms": 14200,
+        "seconds": 18.0,
+        "tiktok_video": "tiktok-reel-Fri.mp4"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/my-fresh-start-notebook-and-pen-set"
     }
   ],
+  "held": [],
   "notes": [
     "Not enough unused videos for the Sun reel.",
     "Not enough unused videos for the Thu reel.",
