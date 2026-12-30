@@ -1,0 +1,34 @@
+{
+  "week_start": "2026-12-28",
+  "season": {
+    "name": "New Year fresh start",
+    "date": "2027-01-16",
+    "products": [
+      "notebook sets",
+      "colouring books",
+      "activity books"
+    ],
+    "angle": "a fresh start for the new year",
+    "_note": "Owner, 1 Dec 2026: fresh start angle for New Year (not a New Year's Eve party angle). Notebook sets are on order; don't post them until they are in the shop, in brand.json with facts from the owner, and their media is in the Drive folder. 'date' is the END of the fresh start run, not New Year's Day: Christmas is listed first so it wins until 26 Dec, then this runs from the week of 28 Dec to mid-January, and Valentine's (listed after) takes over from the week of 18 Jan."
+  },
+  "posts": [],
+  "held": [],
+  "notes": [
+    "Not enough unused videos for the Fri reel.",
+    "Not enough unused videos for the Sun reel.",
+    "Not enough unused videos for the Thu reel.",
+    "No unused photo for Wednesday's carousel.",
+    "No unused photo for Mon's Instagram photo post.",
+    "No unused photo for Thu's Instagram photo post.",
+    "No unused photo for Sat's Instagram photo post.",
+    "Ran out of unused photos from Mon: pins and Stories skipped.",
+    "Catch-up run on 2026-12-30: only posts after today were made."
+  ],
+  "library_left": {
+    "videos": 0,
+    "photos": 0
+  },
+  "live": true,
+  "extra": false,
+  "swap": null
+}
