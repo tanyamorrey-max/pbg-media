@@ -12,9 +12,87 @@
     "_note": "Owner, 1 Dec 2026: fresh start angle for New Year (not a New Year's Eve party angle). Notebook sets are on order; don't post them until they are in the shop, in brand.json with facts from the owner, and their media is in the Drive folder. 'date' is the END of the fresh start run, not New Year's Day: Christmas is listed first so it wins until 26 Dec, then this runs from the week of 28 Dec to mid-January, and Valentine's (listed after) takes over from the week of 18 Jan."
   },
   "posts": [],
-  "held": [],
+  "held": [
+    {
+      "id": "reel-Fri",
+      "format": "reel",
+      "day": "2027-01-01",
+      "time": "18:30",
+      "video": "1IKPsdyIrEsyAAC2-Gvhcu0QamC_u_ZON",
+      "finished_photo": "1ljDor6u8I07nrdwpKBBFmAS06hni2NY6",
+      "finished_video": null,
+      "item": {
+        "name": "Notebook - New Year - Fresh Start - Making.mp4",
+        "title": "Notebook - New Year - Fresh Start",
+        "product": "Notebook and pen sets",
+        "kind": "video",
+        "mime": "video/mp4",
+        "size": 12588321,
+        "md5": "207f726f196c7caaddbd559a8a177711",
+        "added": "2026-12-30",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "New Year fresh start",
+        "date": "2027-01-16",
+        "products": [
+          "notebook sets",
+          "colouring books",
+          "activity books"
+        ],
+        "angle": "a fresh start for the new year",
+        "_note": "Owner, 1 Dec 2026: fresh start angle for New Year (not a New Year's Eve party angle). Notebook sets are on order; don't post them until they are in the shop, in brand.json with facts from the owner, and their media is in the Drive folder. 'date' is the END of the fresh start run, not New Year's Day: Christmas is listed first so it wins until 26 Dec, then this runs from the week of 28 Dec to mid-January, and Valentine's (listed after) takes over from the week of 18 Jan."
+      },
+      "channels": [
+        "instagram",
+        "facebook",
+        "pinterest_video",
+        "tiktok"
+      ],
+      "reason": "no hook scored 75 or more",
+      "hooks": [
+        {
+          "hook": "Nobody tells you a new pen helps reset your focus",
+          "score": 71,
+          "parts": {
+            "stakes": 30,
+            "specific_detail": 0,
+            "curiosity": 20,
+            "short_and_clear": 15,
+            "fits_buyer": 6
+          },
+          "source": "gemini"
+        },
+        {
+          "hook": "Stop facing a new job without a fresh notebook",
+          "score": 71,
+          "parts": {
+            "stakes": 30,
+            "specific_detail": 0,
+            "curiosity": 20,
+            "short_and_clear": 15,
+            "fits_buyer": 6
+          },
+          "source": "gemini"
+        },
+        {
+          "hook": "5 minutes with a lemon notebook resets your day",
+          "score": 61,
+          "parts": {
+            "stakes": 0,
+            "specific_detail": 20,
+            "curiosity": 20,
+            "short_and_clear": 15,
+            "fits_buyer": 6
+          },
+          "source": "gemini"
+        }
+      ]
+    }
+  ],
   "notes": [
-    "Not enough unused videos for the Fri reel.",
     "Not enough unused videos for the Sun reel.",
     "Not enough unused videos for the Thu reel.",
     "No unused photo for Wednesday's carousel.",
