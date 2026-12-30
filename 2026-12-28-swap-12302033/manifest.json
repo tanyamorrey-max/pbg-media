@@ -1,0 +1,677 @@
+{
+  "week_start": "2026-12-28",
+  "season": {
+    "name": "New Year fresh start",
+    "date": "2027-01-16",
+    "products": [
+      "notebook sets",
+      "colouring books",
+      "activity books"
+    ],
+    "angle": "a fresh start for the new year",
+    "_note": "Owner, 1 Dec 2026: fresh start angle for New Year (not a New Year's Eve party angle). Notebook sets are on order; don't post them until they are in the shop, in brand.json with facts from the owner, and their media is in the Drive folder. 'date' is the END of the fresh start run, not New Year's Day: Christmas is listed first so it wins until 26 Dec, then this runs from the week of 28 Dec to mid-January, and Valentine's (listed after) takes over from the week of 18 Jan."
+  },
+  "posts": [
+    {
+      "id": "photo-Thu",
+      "format": "photo",
+      "day": "2026-12-31",
+      "time": "18:30",
+      "photo": "1oQ6jWMa3l14rAHkkGRdrpVJ_6HEtETTA",
+      "item": {
+        "name": "Notebook - New Year - My Fresh Start - Finished.jog",
+        "title": "Notebook - New Year - My Fresh Start - .jog",
+        "product": "Notebook and pen sets",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 796278,
+        "md5": "320fff30ce8284c21b9a4ea88a9adb9c",
+        "added": "2026-12-30",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "New Year fresh start",
+        "date": "2027-01-16",
+        "products": [
+          "notebook sets",
+          "colouring books",
+          "activity books"
+        ],
+        "angle": "a fresh start for the new year",
+        "_note": "Owner, 1 Dec 2026: fresh start angle for New Year (not a New Year's Eve party angle). Notebook sets are on order; don't post them until they are in the shop, in brand.json with facts from the owner, and their media is in the Drive folder. 'date' is the END of the fresh start run, not New Year's Day: Christmas is listed first so it wins until 26 Dec, then this runs from the week of 28 Dec to mid-January, and Valentine's (listed after) takes over from the week of 18 Jan."
+      },
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "Nobody tells you how nice a new pen feels",
+        "hook_score": 83,
+        "hook_options": [
+          {
+            "hook": "120 fresh pages and one lemon pen for your fresh start",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how nice a new pen feels",
+            "score": 83,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop putting off your goals for another week",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to wait until spring to start over",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you your new year goals need a home",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          }
+        ],
+        "body": "When life gives you lemons, write a new chapter in this softcover notebook. It comes with a matching lemon-print pen and 120 lined pages. Perfect for teenagers and grown-ups starting something new or taking five minutes for yourself.",
+        "ig_caption": "Nobody tells you how nice a new pen feels\n\nWhen life gives you lemons, write a new chapter in this softcover notebook. It comes with a matching lemon-print pen and 120 lined pages. Perfect for teenagers and grown-ups starting something new or taking five minutes for yourself.\n\nWhat's your fresh start this year? Tell me below.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "comment",
+        "caption_source": "gemini",
+        "pin_title": "Notebook and pen set for a fresh start",
+        "pin_description": "My Fresh Start notebook and pen set with a lemon design and 120 lined pages. A thoughtful gift for a new job, new home, or new year. Includes a matching pen for \u00a34.99 at thepolarbearsgrotto.co.uk",
+        "story_line": "Write a new chapter with a fresh notebook",
+        "tip": "Keep your notebook and pen by your bedside table so you can jot down your thoughts first thing in the morning.",
+        "tiktok_caption": "Nobody tells you how nice a new pen feels. This lemon-print notebook and pen set is a cheerful gift for anyone starting something new. thepolarbearsgrotto.co.uk # #N #o #t #e",
+        "ask_line": "What's your fresh start this year? Tell me below",
+        "search_words": [
+          "notebook",
+          "pen",
+          "page"
+        ],
+        "qc_score": 95,
+        "qc_parts": {
+          "hook": 25,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "photo-Thu.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/my-fresh-start-notebook-and-pen-set"
+    },
+    {
+      "id": "pin-Thu",
+      "format": "pin",
+      "day": "2026-12-31",
+      "time": "20:00",
+      "photo": "1SaDUX_eRJgnhM6IORlUkaw-XcDTwSQh1",
+      "item": {
+        "name": "Notebook - New Year - My Fresh Start - Finished.jpg",
+        "title": "Notebook - New Year - My Fresh Start",
+        "product": "Notebook and pen sets",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 618623,
+        "md5": "bbc5f71879009c7be154e9cb030cd82c",
+        "added": "2026-12-30",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "New Year fresh start",
+        "date": "2027-01-16",
+        "products": [
+          "notebook sets",
+          "colouring books",
+          "activity books"
+        ],
+        "angle": "a fresh start for the new year",
+        "_note": "Owner, 1 Dec 2026: fresh start angle for New Year (not a New Year's Eve party angle). Notebook sets are on order; don't post them until they are in the shop, in brand.json with facts from the owner, and their media is in the Drive folder. 'date' is the END of the fresh start run, not New Year's Day: Christmas is listed first so it wins until 26 Dec, then this runs from the week of 28 Dec to mid-January, and Valentine's (listed after) takes over from the week of 18 Jan."
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "You don't have to fix everything today, just write on one page",
+        "hook_score": 91,
+        "hook_options": [
+          {
+            "hook": "You don't have to fix everything today, just write on one page",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "120 fresh pages and one lemon pen for your fresh start",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Nobody tells you how hard a fresh start feels without pen and paper",
+            "score": 75,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 12,
+              "curiosity": 20,
+              "short_and_clear": 7,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Stop starting new goals without giving your brain room to write",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 0,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "A busy desk leaves no room to think without a cheerful lemon notebook",
+            "score": 71,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 7,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This My Fresh Start notebook and pen set features a cheerful lemon cover with 120 lined pages for your daily notes. It is made for teenagers and grown-ups stepping into a new year, a new home or a new job. Treat yourself or give it to someone who loves citrus.",
+        "ig_caption": "You don't have to fix everything today, just write on one page\n\nThis My Fresh Start notebook and pen set features a cheerful lemon cover with 120 lined pages for your daily notes. It is made for teenagers and grown-ups stepping into a new year, a new home or a new job. Treat yourself or give it to someone who loves citrus.\n\nSave this for the next new job or new home gift.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Fresh start notebook and pen set for new year goals",
+        "pin_description": "This fresh start notebook and pen set is bright and practical. It features a lined notebook with 120 pages and a matching lemon print pen. Perfect as a gift for a new job or new year planning. thepolarbearsgrotto.co.uk",
+        "story_line": "A fresh start with 120 lined pages",
+        "tip": "Pair a blank notebook with a pen so the recipient can start writing straight away.",
+        "tiktok_caption": "You don't have to fix everything today, just write on one page. This lemon-themed notebook and pen set is made for teenagers and grown-ups starting a fresh chapter or a new job. thepolarbearsgrotto.co.uk #FreshStartNotebook #StationerySet #NewYearGoals #NotebookAndPen",
+        "ask_line": "Save this for the next new job or new home gift",
+        "search_words": [
+          "fresh start notebook",
+          "notebook and pen set",
+          "lined pages"
+        ],
+        "qc_score": 97,
+        "qc_parts": {
+          "hook": 27,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "pin-Thu.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/my-fresh-start-notebook-and-pen-set"
+    },
+    {
+      "id": "story-Sat",
+      "format": "story",
+      "day": "2027-01-02",
+      "time": "09:00",
+      "photo": "1oQ6jWMa3l14rAHkkGRdrpVJ_6HEtETTA",
+      "item": {
+        "name": "Notebook - New Year - My Fresh Start - Finished.jog",
+        "title": "Notebook - New Year - My Fresh Start - .jog",
+        "product": "Notebook and pen sets",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 796278,
+        "md5": "320fff30ce8284c21b9a4ea88a9adb9c",
+        "added": "2026-12-30",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "New Year fresh start",
+        "date": "2027-01-16",
+        "products": [
+          "notebook sets",
+          "colouring books",
+          "activity books"
+        ],
+        "angle": "a fresh start for the new year",
+        "_note": "Owner, 1 Dec 2026: fresh start angle for New Year (not a New Year's Eve party angle). Notebook sets are on order; don't post them until they are in the shop, in brand.json with facts from the owner, and their media is in the Drive folder. 'date' is the END of the fresh start run, not New Year's Day: Christmas is listed first so it wins until 26 Dec, then this runs from the week of 28 Dec to mid-January, and Valentine's (listed after) takes over from the week of 18 Jan."
+      },
+      "channels": [
+        "instagram_story"
+      ],
+      "text": {
+        "hook": "Stop starting every January without five quiet minutes and a proper pen",
+        "hook_score": 91,
+        "hook_options": [
+          {
+            "hook": "Stop starting every January without five quiet minutes and a proper pen",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to fix everything with one pen on one January",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "120 fresh pages and one lemon pen for your fresh start",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          },
+          {
+            "hook": "1. Busy days. 2. A new home. 3. Zero quiet moments",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "A blank lemon notebook beats facing a stressful new job alone",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This My Fresh Start notebook and pen set features 120 lined pages covered in bright lemons and limes. It is made for teenagers and grown-ups starting a new year, a new job or a new home, as well as anyone who loves citrus. You can write your goals in it yourself or give it as a cheerful gift.",
+        "ig_caption": "Stop starting every January without five quiet minutes and a proper pen\n\nThis My Fresh Start notebook and pen set features 120 lined pages covered in bright lemons and limes. It is made for teenagers and grown-ups starting a new year, a new job or a new home, as well as anyone who loves citrus. You can write your goals in it yourself or give it as a cheerful gift.\n\nSave this for the next new job or new home gift.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Fresh start notebook and pen set with lemon print",
+        "pin_description": "Fresh start notebook and pen set with citrus print. This lined notebook includes a matching black ink pen for your daily lists, journal notes and fresh plans. A lovely small gift for someone starting a new job or new home. Find yours at thepolarbearsgrotto.co.uk",
+        "story_line": "A cheerful fresh start for the new year",
+        "tip": "Keep a spare notebook tucked in a drawer for last-minute gifts throughout the year.",
+        "tiktok_caption": "Stop starting every January without five quiet minutes and a proper pen. This lemon notebook and pen set is made for teenagers and grown-ups starting a new year, a new home or a new job. thepolarbearsgrotto.co.uk #notebookset #stationerygift #freshstart #citrusstationery",
+        "ask_line": "Save this for the next new job or new home gift",
+        "search_words": [
+          "notebook and pen set",
+          "lined pages",
+          "write your goals"
+        ],
+        "qc_score": 97,
+        "qc_parts": {
+          "hook": 27,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "story-Sat.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/my-fresh-start-notebook-and-pen-set"
+    },
+    {
+      "id": "photo-Sat",
+      "format": "photo",
+      "day": "2027-01-02",
+      "time": "18:30",
+      "photo": "1SaDUX_eRJgnhM6IORlUkaw-XcDTwSQh1",
+      "item": {
+        "name": "Notebook - New Year - My Fresh Start - Finished.jpg",
+        "title": "Notebook - New Year - My Fresh Start",
+        "product": "Notebook and pen sets",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 618623,
+        "md5": "bbc5f71879009c7be154e9cb030cd82c",
+        "added": "2026-12-30",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "New Year fresh start",
+        "date": "2027-01-16",
+        "products": [
+          "notebook sets",
+          "colouring books",
+          "activity books"
+        ],
+        "angle": "a fresh start for the new year",
+        "_note": "Owner, 1 Dec 2026: fresh start angle for New Year (not a New Year's Eve party angle). Notebook sets are on order; don't post them until they are in the shop, in brand.json with facts from the owner, and their media is in the Drive folder. 'date' is the END of the fresh start run, not New Year's Day: Christmas is listed first so it wins until 26 Dec, then this runs from the week of 28 Dec to mid-January, and Valentine's (listed after) takes over from the week of 18 Jan."
+      },
+      "channels": [
+        "instagram",
+        "facebook"
+      ],
+      "text": {
+        "hook": "Stop waiting until February to take five minutes for yourself",
+        "hook_score": 100,
+        "hook_options": [
+          {
+            "hook": "Stop waiting until February to take five minutes for yourself",
+            "score": 100,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "Nobody tells you how easily 120 blank pages can feel overwhelming",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to fix your whole routine by one January",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "120 fresh pages and one lemon pen for your fresh start",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          },
+          {
+            "hook": "Starting a new job without one cheerful pen to ease the nerves",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This My Fresh Start notebook and pen set features a cheerful lemon cover with 120 lined pages. It is made for teenagers and grown-ups starting a new year, a new job or a new home. You can write your daily goals or give it as a bright gift to anyone who loves citrus.",
+        "ig_caption": "Stop waiting until February to take five minutes for yourself\n\nThis My Fresh Start notebook and pen set features a cheerful lemon cover with 120 lined pages. It is made for teenagers and grown-ups starting a new year, a new job or a new home. You can write your daily goals or give it as a bright gift to anyone who loves citrus.\n\nSave this for the next new job or new home gift.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Fresh Start Notebook and Pen Set for New Year Goals",
+        "pin_description": "Our fresh start notebook and pen set is bright and cheerful. Use this lined notebook and writing pen to write goals for a new job or a new year. A lovely citrus gift for teenagers and grown-ups. Find it at thepolarbearsgrotto.co.uk",
+        "story_line": "A fresh start notebook for the new year",
+        "tip": "Pair a new notebook with a matching pen so the recipient can start writing straight away.",
+        "tiktok_caption": "Stop waiting until February to take five minutes for yourself. This lemon notebook and pen set is made for teenagers and grown-ups starting a new year, a new job, or simply needing five quiet minutes for themselves. thepolarbearsgrotto.co.uk #notebookset #lemonstationery #freshstart #stationerygift",
+        "ask_line": "Save this for the next new job or new home gift",
+        "search_words": [
+          "notebook",
+          "pen set",
+          "write"
+        ],
+        "qc_score": 100,
+        "qc_parts": {
+          "hook": 30,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "photo-Sat.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/my-fresh-start-notebook-and-pen-set"
+    },
+    {
+      "id": "pin-Sun",
+      "format": "pin",
+      "day": "2027-01-03",
+      "time": "20:00",
+      "photo": "1oQ6jWMa3l14rAHkkGRdrpVJ_6HEtETTA",
+      "item": {
+        "name": "Notebook - New Year - My Fresh Start - Finished.jog",
+        "title": "Notebook - New Year - My Fresh Start - .jog",
+        "product": "Notebook and pen sets",
+        "kind": "photo",
+        "mime": "image/jpeg",
+        "size": 796278,
+        "md5": "320fff30ce8284c21b9a4ea88a9adb9c",
+        "added": "2026-12-30",
+        "excluded": false,
+        "ai_made": false,
+        "missing": false
+      },
+      "season": {
+        "name": "New Year fresh start",
+        "date": "2027-01-16",
+        "products": [
+          "notebook sets",
+          "colouring books",
+          "activity books"
+        ],
+        "angle": "a fresh start for the new year",
+        "_note": "Owner, 1 Dec 2026: fresh start angle for New Year (not a New Year's Eve party angle). Notebook sets are on order; don't post them until they are in the shop, in brand.json with facts from the owner, and their media is in the Drive folder. 'date' is the END of the fresh start run, not New Year's Day: Christmas is listed first so it wins until 26 Dec, then this runs from the week of 28 Dec to mid-January, and Valentine's (listed after) takes over from the week of 18 Jan."
+      },
+      "channels": [
+        "pinterest"
+      ],
+      "text": {
+        "hook": "Stop starting every January without five quiet minutes and a proper pen",
+        "hook_score": 91,
+        "hook_options": [
+          {
+            "hook": "Stop starting every January without five quiet minutes and a proper pen",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "You don't have to fix everything with one pen on one January",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "120 fresh pages and one lemon pen for your fresh start",
+            "score": 91,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 20,
+              "short_and_clear": 15,
+              "fits_buyer": 6
+            },
+            "source": "template"
+          },
+          {
+            "hook": "1. Busy days. 2. A new home. 3. Zero quiet moments",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          },
+          {
+            "hook": "A blank lemon notebook beats facing a stressful new job alone",
+            "score": 88,
+            "parts": {
+              "stakes": 30,
+              "specific_detail": 20,
+              "curiosity": 8,
+              "short_and_clear": 15,
+              "fits_buyer": 15
+            },
+            "source": "gemini"
+          }
+        ],
+        "body": "This My Fresh Start notebook and pen set features 120 lined pages covered in bright lemons and limes. It is made for teenagers and grown-ups starting a new year, a new job or a new home, as well as anyone who loves citrus. You can write your goals in it yourself or give it as a cheerful gift.",
+        "ig_caption": "Stop starting every January without five quiet minutes and a proper pen\n\nThis My Fresh Start notebook and pen set features 120 lined pages covered in bright lemons and limes. It is made for teenagers and grown-ups starting a new year, a new job or a new home, as well as anyone who loves citrus. You can write your goals in it yourself or give it as a cheerful gift.\n\nSave this for the next new job or new home gift.\n\nFind them at thepolarbearsgrotto.co.uk",
+        "ask_kind": "save",
+        "caption_source": "gemini",
+        "pin_title": "Fresh start notebook and pen set with lemon print",
+        "pin_description": "Fresh start notebook and pen set with citrus print. This lined notebook includes a matching black ink pen for your daily lists, journal notes and fresh plans. A lovely small gift for someone starting a new job or new home. Find yours at thepolarbearsgrotto.co.uk",
+        "story_line": "A cheerful fresh start for the new year",
+        "tip": "Keep a spare notebook tucked in a drawer for last-minute gifts throughout the year.",
+        "tiktok_caption": "Stop starting every January without five quiet minutes and a proper pen. This lemon notebook and pen set is made for teenagers and grown-ups starting a new year, a new home or a new job. thepolarbearsgrotto.co.uk #notebookset #stationerygift #freshstart #citrusstationery",
+        "ask_line": "Save this for the next new job or new home gift",
+        "search_words": [
+          "notebook and pen set",
+          "lined pages",
+          "write your goals"
+        ],
+        "qc_score": 97,
+        "qc_parts": {
+          "hook": 27,
+          "search_words": 20,
+          "one_ask": 15,
+          "sounds_human": 15,
+          "visual": 10,
+          "channel_rules": 10
+        },
+        "qc_notes": []
+      },
+      "files": {
+        "image": "pin-Sun.png"
+      },
+      "ai_label": false,
+      "link": "https://thepolarbearsgrotto.co.uk/products/my-fresh-start-notebook-and-pen-set"
+    }
+  ],
+  "held": [],
+  "notes": [],
+  "library_left": {
+    "videos": 0,
+    "photos": 0
+  },
+  "live": true,
+  "extra": true,
+  "swap": "Notebook and pen sets"
+}
